@@ -1,0 +1,2599 @@
+A Hat in Time:
+    A Hat in Time: null
+    Locations: null
+    Name: null
+    End Goal: null
+    Shuffle Acts: null
+    Shuffle Alpine Ziplines: null
+    Finale Shuffle: null
+    Logic Difficulty: null
+    Randomize Hat Order: null
+    Umbrella Logic: null
+    Shuffle Storybook Pages: null
+    Shuffle Contracts: null
+    Shuffle Subcon Paintings: null
+    No Subcon Fire Wall Skips: null
+    Starting Chapter: null
+    Cheating the Race Logic: null
+    Shuffle Chapter 6: null
+    Tasksanity: null
+    Tasksanity Task Step: null
+    Tasksanity Check Count: null
+    Exclude Tour Time Rift: null
+    Ship Shape Custom Task Goal: null
+    Enable Death Wish: null
+    Shuffle Chapter 7: null
+    Baseball Bat: null
+    No Ticket Skips: null
+    Lowest Possible Chapter Cost: null
+    Highest Possible Chapter Cost: null
+    Chapter Cost Increment: null
+    Final Chapter Minimum Time Piece Cost: null
+    Final Chapter Maximum Time Piece Cost: null
+    Minimum Yarn Cost: null
+    Maximum Yarn Cost: null
+    Yarn Available: null
+    Min Extra Yarn: null
+    Hat Items: null
+A Link to the Past:
+    A Link to the Past: null
+    Locations: null
+    Name: null
+    Goal: goal
+    Local Items: local_items
+    Mode: mode
+    Dark Room Logic: dark_room_logic
+    Crystals for GT: crystals_needed_for_gt
+    Crystals for Ganon: crystals_needed_for_ganon
+    Triforce Pieces Required: triforce_pieces_required
+    Triforce Pieces Available: triforce_pieces_available
+    Entrance Shuffle: entrance_shuffle
+    Big Key Shuffle: big_key_shuffle
+    Small Key Shuffle: small_key_shuffle
+    Compass Shuffle: compass_shuffle
+    Map Shuffle: map_shuffle
+    Item Pool: item_pool
+    Item Functionality: item_functionality
+    Progressive Items: progressive
+    Boss Shuffle: boss_shuffle
+    Enemy Shuffle: enemy_shuffle
+    Killable Thieves: killable_thieves
+    Randomize Shop Inventories: randomize_shop_inventories
+    Shuffle Shop Inventories: shuffle_shop_inventories
+    Randomize Shop Prices: randomize_shop_prices
+    Randomize Cost Types: randomize_cost_types
+    Shuffle Capacity Upgrades: shuffle_capacity_upgrades
+    Bombless Start: bombless_start
+    Tile Shuffle: tile_shuffle
+ANIMAL WELL:
+    ANIMAL WELL: null
+    Locations: null
+    Name: null
+    Goal: null
+    Key Ring: null
+    Matchbox: null
+    Bunnies as Checks: null
+    Fruitsanity: null
+    Tanking Damage: null
+    Bubble Jumping : null
+    Midair Disc Jumping: null
+    Wheel Tricks: null
+    Ball Throwing: null
+    Flute Jumps: null
+    Obscure Tricks: null
+    Precise Tricks: null
+A Short Hike:
+    A Short Hike: null
+    Locations: null
+    Name: null
+    Goal: null
+    Golden Feathers: null
+    Silver Feathers: null
+    Buckets: null
+    Golden Feather Progression: null
+    Coins per Filler Item: null
+A Space Archipelago:
+    A Short Hike: null
+    Locations: null
+    Name: null
+    Goal: null
+    Start Planet: null
+    Soft Logic: null
+    Early Construction Slots: null
+    Early Colony Ship: null
+    Double Important Items: null
+    Minimum General Science Pack Cost: null
+    Maximum General Science Pack Cost: null
+    Minimum Specialized Science Pack Cost: null
+    Maximum Specialized Science Pack Cost: null
+    Research Tree Layout: null
+    Research With General Science: null
+    Technology Cost Bias: null
+Adventure:
+    Adventure: null
+    Locations: null
+    Name: null
+    Bat Logic: null
+    Dragon Randomization: null
+    Yorgle MaxSpeed: null
+    Grundle MaxSpeed: null
+    Grundle Min Speed: null
+    Rhindle MaxSpeed: null
+    Rhindle Min Speed: null
+    Left Difficulty Switch: null
+    Right Difficulty Switch: null
+    Start Castle: null
+Aquaria:
+    Aquaria: null
+    Locations: null
+    Name: null
+    Objective: null
+    Minibosses to beat: null
+    Big bosses to beat: null
+    Turtle Randomizer: null
+    Early Energy form: null
+    Early Bind song: null
+    Light needed to get to dark places: null
+    Bind song needed to get sing bulbs under rocks: null
+    Unconfine Home Waters Area: null
+    Randomize Ingredients: null
+    Dish Randomizer: null
+    Translate Aquarian: null
+    Infinite Hot Soup: null
+    Open the body tongue: null
+    Skip final boss third form: null
+    Save heal Naija: null
+    Throne as a location: null
+    No progression in hard or hidden locations: null
+Banjo-Tooie:
+    Banjo-Tooie: yamlless
+    Locations: null
+    Name: null
+    Logic Type: null
+    Victory Condition: null
+    Open HAG 1: null
+    Minigame Hunt Length: null
+    Boss Hunt Length: null
+    Jinjo Family Rescue Length: null
+    "Token Hunt: Mumbo Tokens in Pool": null
+    Token Hunt Length: null
+    World Requirements: null
+    Skip Puzzles: null
+    Randomize Banjo-Kazooie Movelist: null
+    Randomize Banjo-Tooie Movelist: null
+    Jamjars' Silo Costs: null
+    Egg Behaviour: null
+    Progressive Beak Buster: null
+    Progressive Shoes: null
+    Progressive Water Training: null
+    Progressive Flight: null
+    Progressive Egg Aim: null
+    Progressive Bash Attack: null
+    Randomize Treble Clefs: null
+    Additional Treble Clefs: null
+    Number of Bass Clefs: null
+    Randomize Jinjos: null
+    Randomize Doubloons: null
+    Randomize Cheato Pages: null
+    Randomize Cheato Rewards: null
+    Randomize Honeycombs: null
+    Randomize Honey B Rewards: null
+    Randomize Big Top Tickets: null
+    Randomize Green Relics: null
+    Targitzan Slightly Sacred Chamber Green Relic Requirement: null
+    Targitzan Boss Green Relic Requirement: null
+    Randomize Beans: null
+    Randomize Mumbo and Humba Magic: null
+    Randomize Stop n Swap: null
+    Randomize Baby T-Rex Roar: null
+    Nestsanity: null
+    Randomize Signposts: null
+    Randomize Train Station Switches: null
+    Randomize Chuffy: null
+    Randomize Warp Pads: null
+    Randomize Silos: null
+    Open Silos: null
+    Randomize World Order: null
+    Randomize World Entrances: null
+    Randomize Bosses: null
+    Open Backdoors: null
+    Open GI Frontdoor: null
+    Signpost Hints: null
+    Signpost Move Hints: null
+    Add Signpost Hints to Archipelago Hints: null
+    Speed Up Minigames: null
+    Tower of Tragedy Quiz: null
+    Skip Klungo: null
+    Automatic Cheat Activation: null
+    Extra Cheats: null
+    King Jingaling Jiggy: null
+    Replace Extra Jiggies: null
+    Replace Extra Notes with filler: null
+    Extra Jiggies Weight: null
+    Extra 5 Notes Weight: null
+    Extra Doubloons Weight: null
+    Egg Nests Weight: null
+    Feather Nests Weight: null
+    Big-O-Pants Weight: null
+    Golden Eggs Weight: null
+    Trip Trap Weight: null
+    Slip Trap Weight: null
+    Transform Trap Weight: null
+    Squish Trap Weight: null
+    Tip Trap Weight: null
+    Max Traps: null
+    Dialog Character: null
+Blasphemous:
+    Blasphemous: null
+    Locations: null
+    Name: null
+    Corpse Hints: null
+    Difficulty: null
+    Penitence: null
+    Starting Location: null
+    Ending: null
+    Skip Long Quests: null
+    Shuffle Thorn: null
+    Shuffle Dash: null
+    Shuffle Wall Climb: null
+    Boots of Pleading: null
+    Purified Hand of the Nun: null
+    Start with Wheel: null
+    Skill Randomizer: null
+    Enemy Randomizer: null
+Bomb Rush Cyberfunk:
+    Bomb Rush Cyberfunk: null
+    Locations: null
+    Name: null
+    Total REP: null
+    Extra REP Required: null
+    Starting Movestyle: null
+Brotato:
+    Brotato: null
+    Locations: null
+    Name: null
+    Wins Required: null
+    Number of Included Characters: null
+    Number of Starting Characters: null
+    Starting Characters: null
+    Waves Per Check: null
+    Gold Reward Mode: null
+    XP Reward Mode: null
+    Enable Enemy XP: null
+    Spawn Normal Loot Crates: null
+    Loot Crate Locations: null
+    Crate Pickup Step: null
+    Loot Crate Groups: null
+    Legendary Loot Crate Locations: null
+    Legendary Loot Crate Groups: null
+    Common Items: null
+    Uncommon Items: null
+    Rare Items: null
+    Legendary Items: null
+    Common Upgrades: null
+    Uncommon Upgrades: null
+    Rare Upgrades: null
+    Legendary Upgrades: null
+    Starting Shop Slots: null
+    Starting Shop Lock Buttons: null
+    Enable Abyssal Terrors DLC: null
+Bumper Stickers:
+    Bumper Stickers: null
+    Locations: null
+    Name: null
+    Task Advances: null
+    Turners: null
+    Paint Cans: null
+Candy Box 2:
+    Candy Box 2: null
+    locations: null
+    Name: null
+    Goal Conditions: null
+    Entrance Randomisation: null
+    Randomise Tower Entrance: null
+    Randomise X Potion: null
+    Starting Weapon: null
+    Progressive Jump: null
+    Candy Production Multiplier: null
+    Candy Drop Multiplier: null
+    Lollipop Production Multiplier: null
+    Candy Merchant's Hat Price (x1000): null
+    Sorceress' Hat Price (x1000): null
+    Teapot Boss HP: null
+    Spells: null
+    Pains au Chocolat Count: null
+    Energy Link: null
+    Font Traps: null
+Castlevania - Circle of the Moon:
+    Castlevania - Circle of the Moon: null
+    Locations: null
+    Name: null
+    Completion Goal: null
+    Auto Run: null
+    DSS Patch: null
+    Always Allow Speed Dash: null
+    Iron Maiden Behavior: null
+    Required Last Keys: null
+    Available Last Keys: null
+    Buff Ranged Familiars: null
+    Buff Sub-weapons: null
+    Buff Shooter Strength: null
+    Item Drop Randomization: null
+    Countdown: null
+    Sub-weapon Shuffle: null
+    Disable Battle Arena MP Drain: null
+    Required Skirmishes: null
+    DSS Pluto and Griffin Run Speed in Air: null
+    Nerf Roc Wing: null
+    Early Escape Item: null
+    Battle Arena Music: null
+Castlevania 64:
+    Castlevania 64: null
+    Locations: null
+    Name: null
+    Stage Shuffle: null
+    Spare Keys: null
+    Dracula's Condition: null
+    Percent Special2s Required: null
+    Total Special2s: null
+    Carrie Logic: null
+    Shop Prices: null
+    Permanent PowerUps: null
+    Panther Dash: null
+    Window Color R: null
+    Window Color G: null
+    Window Color B: null
+    Window Color A: null
+Celeste (Open World):
+    Celeste (Open World): null
+    Locations: null
+    Name: null
+    Goal Area: null
+    Lock Goal Area: null
+    Total Strawberries: null
+    Strawberries Required Percentage: null
+    Checkpointsanity: null
+    Binosanity: null
+    Keysanity: null
+    Gemsanity: null
+    Carsanity: null
+    Roomsanity: null
+    Include Core: null
+    Include B-Sides: null
+    Include C-Sides: null
+    Dash Shuffle: null
+    Climb Shuffle: null
+    Crouch Shuffle: null
+    Split Interactables: null
+    Logic Difficulty: null
+Celeste 64:
+    Celeste 64: null
+    Locations: null
+    Name: null
+    Total Strawberries: null
+    Strawberries Required Percentage: null
+    Move Shuffle: null
+    Friendsanity: null
+    Signsanity: null
+    Carsanity: null
+    Checkpointsanity: null
+ChecksFinder:
+    ChecksFinder: null
+    Locations: null
+    Name: null
+    Start Inventory: null
+Choo-Choo Charles:
+    Choo-Choo Charles: null
+    Locations: null
+    Name: null
+Civilization VI:
+    Civilization VI: null
+    Locations: null
+    Name: null
+    Progression Style: null
+    Shuffle Goody Hut Rewards: null
+    Boostsanity: null
+    Hide Item Names: null
+    Advisor Indicates Progression Items: null
+CrossCode:
+    CrossCode: null
+    locations: null
+    Name: null
+    Goal: null
+    Enable DLC: null
+    Closed Gaia: null
+    Quest Randomization: null
+    Shop Randomization: null
+    Shop Send Mode: null
+    Shop Receive Mode: null
+    Rhombus Hub Unlock: null
+    Progressive Area Unlocks: null
+    Progressive Equipment: null
+    Keyrings: null
+    Botanics Randomization: null
+    Small Key Shuffle: null
+    Master Key Shuffle: null
+    Chest Lock Randomization: null
+    Unlocked Chest Weight: null
+    Bronze Chest Lock Weight: null
+    Silver Chest Lock Weight: null
+    Gold Chest Lock Weight: null
+    Common Pool Weight: null
+    Rare Pool Weight: null
+    Epic Pool Weight: null
+    Legendary Pool Weight: null
+    Consumable Weight: null
+    Drop Weight: null
+    Trap Percentage: null
+Crystal Project:
+    Crystal Project: null
+    locations: null
+    Name: null
+    Goal: null
+    Job count that unlocks Astley's throne room: null
+    Clamshells needed to win: null
+    Extra Clamshells in the pool: null
+    Job Rando: null
+    Starting Job Quantity: null
+    Disable Sparks: null
+    Kill Bosses Mode: null
+    Shopsanity: null
+    Regionsanity: null
+    Regionsanity Starter Region Minimum Level: null
+    Regionsanity Starter Region Maximum Level: null
+    Home Point Hustle: null
+    Regions to include in game: null
+    Progressive Mount Mode: null
+    Starting Level: null
+    Level Gating: null
+    Level Compared to Enemies: null
+    Progressive Level Size: null
+    Max Level: null
+    Starting Passive Points: null
+    Maximum Passive Points: null
+    Passive Point Boost Size: null
+    Key Mode: null
+    Obscure Routes: null
+    Hop To It: null
+    Skip Quizard Quiz: null
+    Prioritize Crystals: null
+    Automatically Spend LP: null
+    Automatically Equip Passives: null
+    Easy Leveling: null
+    Progressive Equipment: null
+    Begin with Treasure Finder: null
+    Begin with Area Maps: null
+    Fill Full Map: null
+    Skip Intro Crawl: null
+    Include Summons in the item pool: null
+    Include Scholar Abilities in the item pool: null
+    Trap Likelihood: null
+    Item Info Mode: null
+    Percent of checks that must be collected to earn info on treasure and store icons.: null
+    Randomize Music: null
+    Use Mods: null
+Dark Cloud 1:
+    Dark Cloud 1: null
+    locations: null
+    Name: null
+    Boss Goal: boss_goal
+    Required Memory Count: memory_count
+    Open Dungeon: open_dungeon
+    Chest Sanity: miracle_sanity
+    Shop Sanity: shop_sanity
+    Floor Sanity: floor_sanity
+    ABS Multiplier: abs_multiplier
+    Attachment Multiplier: attach_multiplier
+    Auto Build Buildings: auto_build
+Dark Souls III:
+    Dark Souls III: null
+    Locations: null
+    Name: null
+    Late Basin of Vows: null
+    Late DLC: null
+    Enable DLC: null
+    Enable NG+: null
+    Randomize Starting Loadout: null
+    No Equip Load: null
+    No Weapon Requirements: null
+    No Spell Requirements: null
+    Randomize Infusion: null
+    Percentage of Infused Weapons: null
+    Randomize Weapon Level: null
+    Percentage of Randomized Weapons: null
+DLCQuest:
+    DLCQuest: null
+    Locations: null
+    Name: null
+    CoinSanity: null
+    Coin Bundle Quantity: null
+    Permanent Coins: null
+    Item Shuffle: null
+    Start Inventory: null
+Donkey Kong 64:
+    Donkey Kong 64: null
+    Locations: null
+    Name: null
+    Goal: null
+    Amount of Pregiven Keys: null
+    Require Beating K. Rool: null
+    Shuffle Helm: null
+    K. Rool Phase Count: null
+    Helm Phase Count: null
+    K. Rool In Boss Pool: null
+    Medal CB Requirements: null
+    CB Requirement Setting: null
+    Mermaid Requirement: null
+    Jetpac Requirement: null
+    Rareware GB Requirment: null
+    Randomize B. Lockers: null
+    Maximum B. Locker: null
+    Chaos B. Lockers: null
+    Maximize Helm B. Locker: null
+    Chaos Ratio: null
+    Open Lobbies: null
+    Switchsanity: null
+    Climbing Shuffle: null
+    Starting Kong Count: null
+    Starting Move Count: null
+    Shop Keepers in Pool: null
+    Half Medals in Pool: null
+    Randomize Hint: null
+    Boulders in Pool: null
+    Dropsanity: null
+    Hard Minigames: null
+    Auto Complete Bonus Barrels: null
+    Helm Room Bonus Count: null
+    Crown Door Item: null
+    Coin Door Item: null
+    Smaller Shops: null
+    Puzzle Randomization: null
+    Snide Maximum: null
+    Alternate Minecart Mayhem: null
+    Loading Zone Rando: null
+    Galleon Water Level: null
+    Add Snide Turnins to the Pool: null
+Donkey Kong Country:
+    Donkey Kong Country: null
+    Locations: null
+    Name: null
+    Starting Kong: null
+    Big Bananas Required: null
+    Jungle Levels Required: null
+    Mines Levels Required: null
+    Valley Levels Required: null
+    Glacier Levels Required: null
+    Industries Levels Required: null
+    Caverns Levels Required: null
+    Starting World: null
+    KONG Letters Checks: null
+    Balloon Checks: null
+    Banana Bunches Checks: null
+    Animal Token Checks: null
+    Trap Fill Percentage: null
+    Jump Trap Weight: null
+    Sticky Floor Trap Weight: null
+    Stun Trap Weight: null
+    Nut Trap Weight: null
+    Army Trap Weight: null
+    Animal Bonus Trap Weight: null
+    Set Custom Palettes: null
+    Donkey Active Palette: null
+    Donkey Inactive Palette: null
+    Diddy Active Palette: null
+    Diddy Inactive Palette: null
+    KONG Letters: null
+Donkey Kong Country 2:
+    Donkey Kong Country 2: null
+    Locations: null
+    Name: null
+    Starting Kong: null
+    Goal: null
+    Flying Krock Tokens: null
+    Lost World Rocks: null
+    Galleon Levels Required: null
+    Cauldron Levels Required: null
+    Quay Levels Required: null
+    Kremland Levels Required: null
+    Gulch Levels Required: null
+    Keep Levels Required: null
+    Krock Levels Required: null
+    Shuffle Levels: null
+    KONG Letters Checks: null
+    DK Coin Checks: null
+    Balloonsanity: null
+    Coinsanity: null
+    Bananasanity: null
+    Swanky Quiz Checks: null
+    Trap Fill Percentage: null
+    Freeze Trap Weight: null
+    Reverse Trap Weight: null
+    Honey Trap Weight: null
+    Ice Trap Weight: null
+    TNT Barrel Trap Weight: null
+    Diddy Active Palette: null
+    Diddy Inactive Palette: null
+    Diddy Invincible Palette: null
+    Diddy Frozen Palette: null
+    Diddy Reversed Palette: null
+    Diddy Slow Palette: null
+    Dixie Active Palette: null
+    Dixie Inactive Palette: null
+    Dixie Invincible Palette: null
+    Dixie Frozen Palette: null
+    Dixie Reversed Palette: null
+    Dixie Slow Palette: null
+    Rambi Palette: null
+    Enguarde Palette: null
+    Squitter Palette: null
+    Rattly Palette: null
+    Squawks Palette: null
+    Quawks Palette: null
+DOOM 1993:
+    DOOM 1993: null
+    Locations: null
+    Name: null
+    Goal: null
+    Difficulty: null
+    Random Monsters: null
+    Random Pickups: null
+    Random Music: null
+    Flip Levels: null
+    Start With Computer Area Maps: null
+    Episode 1: null
+    Episode 2: null
+    Episode 3: null
+    Episode 4: null
+    Split Backpack: null
+    Backpack Count: null
+DOOM II:
+    DOOM II: null
+    Locations: null
+    Name: null
+    Difficulty: null
+    Random Monsters: null
+    Random Pickups: null
+    Start With Computer Area Maps: null
+    Episode 1: null
+    Episode 2: null
+    Episode 3: null
+    Secret Levels: null
+    Split Backpack: null
+    Backpack Count: null
+Dragon Quest IX:
+    Dragon Quest IX: null
+    Locations: null
+    Name: null
+    Game Goal: null
+    Randomize Skill Trees: null
+    Shops: null
+    Shop prices: null
+    Shop Price Range Minimum: null
+    Shop Price Range Maximum: null
+Dragon Warrior:
+    Dragon Warrior: null
+    Locations: null
+    Name: null
+    LevelSanity: null
+    LevelSanity Range: null
+    SearchSanity: null
+    ShopSanity: null
+    MonsterSanity: null
+    Randomize Growth: null
+    Random Spell Learning: null
+    Scared Metal Slimes: null
+    Scaled Metal Slime XP: null
+    Bonk Damage: null
+    Enable Death Necklace: null
+    Enable Torches in Battle: null
+    Repel in Dungeons: null
+    Permanent Torch: null
+    Fast Text: null
+    Summer Sale: null
+    Levelling Speed: null
+    Return Escapes: null
+    Return to Town: null
+    Warp Whistle: null
+    Levelup Refill: null
+    Charlock Inn: null
+    DL1 Crits: null
+    DL2 Crits: null
+EarthBound:
+    EarthBound: null
+    Locations: null
+    Name: null
+    Shop Randomizer: null
+    Dungeon Shuffle: null
+    Magicant Mode: null
+    Monkey Caves Mode: null
+    No Free Sanctuaries: null
+    Starting Character: null
+    PSI Shuffle: null
+Factorio:
+    Factorio: null
+    Locations: null
+    Name: null
+    Maximum Required Science Pack: null
+    Goal: null
+    Technology Tree Layout: null
+    Maximum Science Pack Cost: null
+    Tech Cost Distribution: null
+    Science Pack Cost Mix: null
+    Ramping Tech Costs: null
+    Rocket Silo: null
+    Satellite: null
+    Free Samples Quality: null
+    Recipe Time: null
+    CraftSanity: null
+    World Generation: null
+Factorio - Space Age Without Space:
+    Factorio - Space Age Without Space: null
+    Locations: null
+    Name: null
+    Maximum Required Science Pack: null
+    Goal: null
+    Technology Tree Layout: null
+    Maximum Science Pack Cost: null
+    Tech Cost Distribution: null
+    Science Pack Cost Mix: null
+    Ramping Tech Costs: null
+    Rocket Silo: null
+    Satellite: null
+    Free Samples Quality: null
+    Recipe Time: null
+    CraftSanity: null
+    Free Power: null
+    World Generation: null
+Faxanadu:
+    Faxanadu: null
+    Locations: null
+    Name: null
+    Keep Shop Red Potions: null
+    Include Pendant: null
+    Require Dragon Slayer: null
+    Random Musics: null
+    Random Sounds: null
+    Random NPCs: null
+    Random Monsters: null
+    Random Rewards: null
+Final Fantasy Mystic Quest:
+    Final Fantasy Mystic Quest: null
+    Locations: null
+    Name: null
+    Logic: logic
+    Sky Coin Mode: sky_coin_mode
+    Shattered Sky Coin: shattered_sky_coin_quantity
+    Starting Weapon: starting_weapon
+    Progressive Gear: progressive_gear
+    Leveling Curve: leveling_curve
+    Starting Companion: starting_companion
+    Companions' Locations: companions_locations
+    Companion Leveling Type: companion_leveling_type
+    Companion Spellbook Type: companion_spellbook_type
+    Enemies Density: enemies_density
+    Enemies Scaling Lower: enemies_scaling_lower
+    Bosses Scaling Lower: bosses_scaling_lower
+    Bosses Scaling Upper: bosses_scaling_upper
+    Enemizer Attacks: enemizer_attacks
+    Shuffle Enemies' Positions: shuffle_enemies_position
+    Progressive Formations: progressive_formations
+    Doom Castle: doom_castle_mode
+    Doom Castle Shortcut: doom_castle_shortcut
+    Tweak Frustrating Dungeons: tweak_frustrating_dungeons
+    Map Shuffle: map_shuffle
+    Shuffle Battlefield Rewards: shuffle_battlefield_rewards
+    Battlefields Battles Quantity: battlefields_battles_quantities
+Final Fantasy Tactics Ivalice Island:
+    Final Fantasy Tactics Ivalice Island: null
+    Locations: null
+    Name: null
+    Zodiac Stones in Pool: null
+    Zodiac Stones Required: null
+    Zodiac Stone Locations: null
+    Final Battles: null
+    Sidequest Battles: null
+    Rare Battles: null
+    Chemist Placement: null
+    Poach Locations: null
+    Move-Find Item Locations: null
+    Move-Find Item Location Logic: null
+Frogmonster:
+    Frogmonster: null
+    Locations: null
+    Name: null
+    Game Difficulty: null
+    Goal: null
+    Shuffle Slide Puzzles: null
+    Shuffle Bug-Eating Effects: null
+    Shuffle Workshop Key: null
+    Open City: null
+Funi Raccoon Game:
+    Funi Raccoon Game: null
+    Locations: null
+    Name: null
+    Goal: null
+    Eurosanity: null
+    Jewelsanity: null
+    Hatsanity: null
+    Lugh Quest Locking: null
+    Trap Toggle: null
+    Museum Threshold: null
+    Act 2 Threshold: null
+    Act 3 Threshold: null
+    Act 4 Threshold: null
+    Raccoon Color Randomization: null
+"Garfield Kart - Furious Racing":
+    "Garfield Kart - Furious Racing": null
+    Locations: null
+    Name: null
+    Goal: null
+    CC Requirement: null
+    Randomize Races: null
+    Progressive Cups: null
+    Randomize Puzzle Pieces: null
+    Puzzle Piece Count: null
+    Randomize Characters: null
+    Randomize Karts: null
+    Randomize Hats: null
+    Randomize Spoilers: null
+    Stat Randomizer: null
+    Randomize Items: null
+    Lap Sanity: null
+Gato Roboto B-Side:
+    Gato Roboto B-Side: null
+    Locations: null
+    Name: null
+    Use Smallmech: null
+    Use Watermech: null
+    Gato Tech: null
+    Nexus Start: null
+    Aqueduct Goal: null
+    Heater Core Goal: null
+    Ventilation Goal: null
+    Loresanity: null
+    Bosssanity: null
+Gauntlet Legends:
+    Gauntlet Legends: null
+    Locations: null
+    Name: null
+    Chests and Barrels: null
+    Obelisks: null
+    Mirror Shards: null
+    Goal: null
+    Boss Goal Count: null
+    Max Difficulty Value: null
+    Infinite Keys: null
+    Permanent Speed Boots: null
+    Trap Frequency: null
+    unlock_character_one: null
+    unlock_character_two: null
+    unlock_character_three: null
+    unlock_character_four: null
+Golden Sun The Lost Age:
+    Golden Sun The Lost Age: null
+    Locations: null
+    Name: null
+    Goal: null
+    Djinn Hunt Count: null
+    Item Shuffle: null
+    Shortcut Mars Lighthouse: null
+    Shortcut Magma Rock: null
+    Lemurian Ship: null
+    Start with Ship Wings: null
+    Second Starting Character: null
+    Enable Hard Mode: null
+Here Comes Niko!:
+    Here Comes Niko!: null
+    Locations: null
+    Name: null
+    Enable Achievements: null
+    Shuffle Handsome Frog: null
+    Shuffle Gary's Garden: null
+    Gary's Garden Access: null
+    Level Specific Keys: null
+    Cassette Logic: null
+    Extra Cassettes in Item Pool: null
+    Progressive Contact List: null
+    Snail Shop: null
+    Speed Boost in Item Pool: null
+    Completion Goal: null
+    Safety Helmet: null
+    Bug net: null
+    Soda Cans: null
+    Parasols: null
+    Swimming: null
+    Textbox: null
+    Air Conditioners: null
+    Apple Basket: null
+    Fishsanity: null
+    Seedsanity: null
+    Flowersanity: null
+    Bonesanity: null
+    Applesanity: null
+    Bugsanity: null
+    Chatsanity: null
+    Thoughtsanity: null
+    Trap Chance: null
+Heretic:
+    Heretic: null
+    Locations: null
+    Name: null
+    Goal: null
+    Difficulty: null
+    Start With Map Scrolls: null
+    Episode 1: null
+    Episode 2: null
+    Episode 3: null
+    Episode 4: null
+    Episode 5: null
+    Split Bag of Holding: null
+    Bag of Holding Count: null
+Hollow Knight:
+    Hollow Knight: null
+    Locations: null
+    Name: null
+    Goal: null
+    Randomize Swim: null
+    Randomize Charm Notches: null
+    Randomize Geo Chests: null
+    Randomize Junk Pit Chests: null
+    Randomize Whispering Roots: null
+    Randomize Mimics: null
+    Randomize Maps: null
+    Randomize Lifeblood Cocoons: null
+    Randomize Journal Entries: null
+    Randomize Nail: null
+    Randomize Geo Rocks: null
+    Randomize Boss Geo: null
+    Randomize Soul Totems: null
+    Randomize Lore Tablets: null
+    Randomize Elevator Pass: null
+    Precise Movement: null
+    Proficient Combat: null
+    Background Object Pogos: null
+    Enemy Pogos: null
+    Obscure Skips: null
+    Shade Skips: null
+    Infection Skips: null
+    Fireball Skips: null
+    Acid Skips: null
+    Grub Hunt Goal: null
+    White Palace: null
+    Additional Shop Slots: null
+    Split Crystal Heart: null
+    Split Mothwing Cloak: null
+    Split Mantis Claw: null
+    Costsanity: null
+Hylics 2:
+    Hylics 2: null
+    Locations: null
+    Name: null
+    Shuffle Party Members: null
+    Shuffle Gestures: null
+    Shuffle Red Medallions: null
+    Start Location: null
+Inscryption:
+    Inscryption: null
+    Locations: null
+    Name: null
+    Goal: null
+    Randomize Codes: null
+    Randomize Deck: null
+    Randomize Abilities: null
+    Epitaph Pieces Randomization: null
+    Painting Checks Balancing: null
+"Jak and Daxter: The Precursor Legacy":
+    "Jak and Daxter: The Precursor Legacy": null
+    Locations: null
+    Name: null
+    Enable Move Randomizer: enable_move_randomizer
+    Enable Orbsanity: enable_orbsanity
+    Global Orbsanity Bundle Size: global_orbsanity_bundle_size
+    Per Level Orbsanity Bundle Size: level_orbsanity_bundle_size
+    Fire Canyon Cell Count: fire_canyon_cell_count
+    Mountain Pass Cell Count: mountain_pass_cell_count
+    Lava Tube Cell Count: lava_tube_cell_count
+    Citizen Orb Trade Amount: citizen_orb_trade_amount
+    Oracle Orb Trade Amount: oracle_orb_trade_amount
+Kingdom Hearts 2:
+    Kingdom Hearts 2: null
+    Locations: null
+    Name: null
+    Level Depth: null
+    Goal: null
+    Add Casual Bounties: null
+    Final Xemnas: null
+    Lucky Emblems Available: null
+    Lucky Emblems Required: null
+    Bounties Available: null
+    Bounties Required: null
+    Start with Bounties Hinted: null
+    Fight Logic: null
+    Donald & Goofy Statsanity: null
+    Super Bosses: null
+    Olympus Cups: null
+    Atlantica Toggle: null
+Kingdom Hearts:
+    Kingdom Hearts: null
+    Locations: null
+    Name: null
+    Final Rest Door Key: null
+    End of the World Unlock: null
+    Lucky Emblems to Open End of the World: null
+    Lucky Emblems to Open Final Rest Door: null
+    Lucky Emblems in Pool: null
+    Super Bosses: null
+    Atlantica: null
+    100 Acre Wood: null
+    Cups: null
+    Puppy Value: null
+    Keyblades Unlock Chests: null
+    EXP Multiplier: null
+    Logic Difficulty: null
+    Extra Shared Abilities: null
+    Randomize Emblem Pieces: null
+    Randomize Postcards: null
+    Keyblade Stats: null
+    Slot 2 Level Checks: null
+    Jungle Slider: null
+    Destiny Islands: null
+    Orichalcum In Pool: null
+    Orichalcum Price: null
+    Mythril In Pool: null
+    Mythril Price: null
+    Randomize AP Costs: null
+    Day 2 Materials: null
+    Homecoming Materials: null
+    Materials in Pool: null
+Kirby's Dream Land 3:
+    Kirby's Dream Land 3: null
+    Locations: null
+    Name: null
+    Goal: null
+    Max Heart Stars: null
+    Required Heart Stars: null
+    Gooey Trap Percentage: null
+    Slowness Trap Percentage: null
+    Ability Trap Percentage: null
+    Jumping Target Score: null
+    Stage Shuffle: null
+    Boss Shuffle: null
+    Allow Boss Butch Bosses: null
+    Animal Randomization: null
+    Copy Ability Randomization: null
+    Consumable-sanity: null
+    Starsanity: null
+    Kirby Flavor: null
+    Gooey Flavor: null
+    Music Randomization: null
+    Virtual Console Changes: null
+Landstalker - The Treasures of King Nole:
+    Landstalker - The Treasures of King Nole: null
+    Locations: null
+    Name: null
+    Goal: null
+    Starting Region: null
+    Jewel Count: null
+    Combat Difficulty: null
+    Hint Count: null
+Lingo:
+    Lingo: null
+    Locations: null
+    Name: null
+    Shuffle Doors: null
+    Group Doors: null
+    Progressive Orange Tower: null
+    Progressive Colorful: null
+    Location Checks: null
+    Shuffle Colors: null
+    Shuffle Panels: null
+    Shuffle Paintings: null
+    Enable Pilgrimage: null
+    Allow Roof Access for Pilgrimage: null
+    Allow Paintings for Pilgrimage: null
+    Sunwarp Access: null
+    Shuffle Sunwarps: null
+    Victory Condition: null
+    Mastery Achievements: null
+    Level 2 Requirement: null
+    Trap Percentage: null
+Links Awakening DX:
+    Links Awakening DX: null
+    Locations: null
+    Name: null
+    Trade Quest: null
+    Rooster: null
+    Dungeon Shuffle: null
+    Entrance Shuffle: null
+    Goal: null
+    Instrument Count: null
+    Trendy Game: null
+    Foreign Item Icons: null
+    Shuffle Nightmare Keys: null
+    Shuffle Small Keys: null
+    Music: null
+    Shuffle Instruments: null
+    Stealing: null
+    Overworld: null
+    Stabilize Item Pool: null
+Lufia II Ancient Cave:
+    Lufia II Ancient Cave: null
+    Locations: null
+    Name: null
+    Blue chest chance: null
+    Blue chest count: null
+    Boss: null
+    Capsule monster starting form: null
+    Capsule monster starting level: null
+    Crowded floor chance: null
+    Default capsule monster: null
+    Default party lineup: null
+    Enemy floor numbers: null
+    Enemy movement patterns: null
+    EXP modifier: null
+    Final floor: null
+    Increase gear variety after B9: null
+    Goal: null
+    Healing tile floor chance: null
+    Iris treasure floor chance: null
+    Iris treasures required: null
+    Master HP: null
+    Shuffle capsule monsters: null
+    Shuffle party members: null
+Luigi's Mansion:
+    Luigi's Mansion: null
+    Locations: null
+    Name: null
+    Rank Requirement: null
+    Game Mode: null
+    Starting Vacuum: null
+    Walk Speed: null
+    Vacuum Upgrades: null
+    Boo Radar: null
+    Hidden Mansion: null
+    Enable Fear Animation: null
+    Enable Pickup Animation: null
+    Luigi's Maximum Health: null
+    Music Randomization: null
+    Randomized Door Model: null
+    Early First Key: null
+    Door Randomization: null
+    Enemizer: null
+    Random Spawn Location: null
+    Portrait Ghost Hints: null
+    Hint Distribution: null
+    Send Hints: null
+    Toadsanity: null
+    " Gold Mice": null
+    Furnisanity: null
+    Boosanity: null
+    Portrification: null
+    Silver Border Portrait Ghosts: null
+    Gold Border Portrait Ghosts: null
+    Lightsanity: null
+    Walksanity: null
+    Speedy Spirits: null
+    What do you mean these are locations?: null
+    Grassanity: null
+    Boo Gates: null
+    Fortune-Teller Requirements: null
+    Balcony Boo Count: null
+    Altar Boo Count: null
+    King Boo's Health: null
+    Boolossus Diffculty: null
+    Boo Health Option: null
+    Boo Health Value: null
+    Boo Speed: null
+    Boo Escape Time: null
+    Angry Boos: null
+    Portrait Health Option: null
+    Portrait Health Value: null
+    Extra Boo Spots: null
+    Chest Cosmetics: null
+    Trap Appearance: null
+    Press A to Mario: null
+    Spookiness: null
+    EnergyLink: null
+    Trap Percentage: null
+Manic Miners:
+    Manic Miners: null
+    Locations: null
+    Name: null
+    Victory Condition: null
+    Target Level Count: null
+    Target Times Are Locations: null
+    Target Time Difficulty: null
+    Crystal Targets Are Locations: null
+    Progressive Items: null
+    Miner Cap: null
+    Include 'Standard' Campaign Levels: null
+    Include 'Remastered' Campaign Levels: null
+    Include 'Classic' Campaign Levels: null
+    Include 'Baz's Mod' Campaign Levels: null
+Mario & Luigi Superstar Saga:
+    Mario & Luigi Superstar Saga: null
+    Locations: null
+    Name: null
+    Coin Blocks: null
+    Skip Bowser's Castle: null
+    Start With Extra Pipes: null
+    Skip Minecart Minigame: null
+    Disable Surf Minigame: null
+    Remove Harhall's Pants: null
+    Item Block Visibility: null
+    Chuckle Beans: null
+    Goal: null
+    Emblems Required: null
+    Emblems Available: null
+    Music Options: null
+    Randomize Enemies: null
+    Randomize Bosses: null
+    Scale Enemy Stats: null
+    XP Multiplier: null
+    Tattle HP: null
+    Mario's Color: null
+    Luigi's Color: null
+    Mario's Pants Color: null
+    Luigi's Pants Color: null
+Mario Kart Double Dash:
+    Mario Kart Double Dash: null
+    Locations: null
+    Name: null
+    Goal: null
+    Trophy Requirement Percent: null
+    Grand Prix Trophies: null
+    Shuffle Extra Trophies: null
+    Logic Difficulty: null
+    Time Trials: null
+    All Cup Tour Length: null
+    Mirror is 200cc: null
+    Items for Everybody: null
+    Start Items per Character: null
+    Kart Upgrades: null
+    Item Boxes as Locations: null
+    Add Custom Item Boxes: null
+    Shortcuts as Locations: null
+    Frantic Items: null
+    Guaranteed Items: null
+    Trap Chance: null
+Mega Man 2:
+    Mega Man 2: null
+    Locations: null
+    Name: null
+    EnergyLink: null
+    Starting Robot Master: null
+    Consumables: null
+    Yoku Block Jumps: null
+    Enable Lasers: null
+    Random Enemy Weaknesses: null
+    Strict Boss Weaknesses: null
+    Random Boss Weaknesses: null
+    Wily 5 Requirement: null
+    Palette Shuffle: null
+    Random Music: null
+Mega Man 3:
+    Mega Man 3: null
+    Locations: null
+    Name: null
+    EnergyLink: null
+    Starting Robot Master: null
+    Consumables: null
+    Random Enemy Weaknesses: null
+    Strict Boss Weaknesses: null
+    Random Boss Weaknesses: null
+    Wily 4 Requirement: null
+    Palette Shuffle: null
+    Music Shuffle: null
+Mega Man X:
+    Mega Man x1000: null
+    Locations: null
+    Name: null
+    Starting HP: null
+    Heart Tank Effectiveness: null
+    Boss Weakness Randomization: null
+    Boss Weakness Strictness: null
+    Boss Randomize HP: null
+    Jammed Buster: null
+    Pickupsanity: null
+    Early Legs: null
+    Fortress Levels Bundle Unlock: null
+    Sigma Fortress Rules: null
+    Sigma Medal Count: null
+Mega Man X2:
+    Mega Man X2: null
+    Locations: null
+    Name: null
+    Energy Link: null
+    Death Link: null
+    Damage Link: null
+    Starting HP: null
+    Heart Tank Effectiveness: null
+    Boss Weakness Randomization: null
+    Boss Weakness Strictness: null
+    Boss Randomize HP               : null
+    Pickup Locations: null
+    Jammed Buster: null
+    Enhancement Chips: null
+    Shoryuken In Pool: null
+    X-Hunter Base Open: null
+    X-Hunter Base Medal Count: null
+    X-Hunter Base 4 Rematch count: null
+    X-Hunter Level Unlock: null
+    X-Hunters Medal Count: null
+Mega Man X3:
+    Mega Man X3: null
+    Locations: null
+    Name: null
+    Starting HP: null
+    Heart Tank Effectiveness: null
+    Boss Weakness Randomization: null
+    Boss Weakness Strictness: null
+    Boss Randomize HP: null
+    Pickupsanity: null
+    Jammed Buster: null
+    Doppler Lab rules: null
+    Doppler Medal Count: null
+    Doppler Lab 2 Boss: null
+    Doppler Lab 3 Rematch count: null
+    Doppler Lab Levels Bundle Unlock: null
+    Vile Stage rules: null
+    Vile Medal Count: null
+    Bit Medal Count: null
+    Byte Medal Count: null
+MegaMan Battle Network 3:
+    MegaMan Battle Network 3: null
+    Locations: null
+    Name: null
+    Extra Undernet Ranks: null
+    Include Jobs: null
+    Trade Quest Hinting: null
+Meritous:
+    Meritous: null
+    Locations: null
+    Name: null
+    Goal: null
+    Include PSI Keys: null
+    Include Evolution Traps: null
+    Item cache cost scaling: null
+Muse Dash:
+    Muse Dash: null
+    Locations: null
+    Name: null
+    DLC Packs: null
+    Additional Song Count: null
+    Song Difficulty: null
+    Trap Percentage: null
+Nine Sols:
+    Nine Sols: null
+    Locations: null
+    Name: null
+    Logic Difficulty: null
+    Shuffle Sol Seals: null
+    Seals For Eigong: null
+    Randomize Shops: null
+    Skip Soulscape Platforming: null
+    Jade Cost Maximum: null
+    First Root Node: null
+    Shuffle Some Root Nodes: null
+    Shuffle Wall Climb: null
+Noita:
+    Noita: null
+    Locations: null
+    Name: null
+    Victory Condition: victory_condition
+    Path Option: path_option
+    Hidden Chests per Biome: hidden_chests
+    Pedestal Checks per Biome: pedestal_checks
+    Orbs as Location Checks: orbs_as_checks
+    Bosses as Location Checks: bosses_as_checks
+    Extra Orbs: extra_orbs
+    Shop Price Reduction: shop_price
+Ori and the Blind Forest:
+    Ori and the Blind Forest: null
+    Locations: null
+    Name: null
+    Goal: null
+    Require Final Escape: null
+    Warmth Fragments Available: null
+    Warmth Fragments Required: null
+    Relic Count: null
+    Difficulty: null
+    Extra Mapstones: null
+    Extra Skills: null
+    Logic Modifiers: null
+Ori and the Will of the Wisps:
+    Ori and the Will of the Wisps: null
+    Locations: null
+    Name: null
+    Goal: null
+    Logic difficulty: null
+    Glitches: null
+    Starting location: null
+    Randomize Doors: null
+    Launch Fragments: null
+    Relic Count: null
+    Quests: null
+    Glades Done: null
+    No Combat: null
+    No Trials: null
+    No Willow hearts: null
+    No Rain: null
+    Better Wellspring: null
+    Spawn with Sword: null
+    Spawn with Regenerate: null
+    Extra teleporters: null
+    Bonus items: null
+    Extra bonus items: null
+    Skill upgrades: null
+    Free Teleporters: null
+Outer Wilds:
+    Outer Wilds: null
+    Locations: null
+    Name: null
+    Goal: null
+    Spawn: null
+    Enable Echoes of the Eye DLC: null
+    Randomize Warp Platforms: null
+    Logsanity: null
+    Split Translator: null
+Overcooked! 2:
+    Overcooked! 2: null
+    Locations: null
+    Name: null
+    Shuffle Level Order: shuffle_level_order
+    Enabled DLC: include_dlcs
+    Include Horde Levels: include_horde_levels
+    Prep Level Behavior: prep_levels
+    Kevin Level Checks: kevin_levels
+    Stars to Win: stars_to_win
+    Star Difficulty %: star_threshold_scale
+Paint:
+    Paint: null
+    Locations: null
+    Name: null
+    Logic Percent: logic_percent
+    Goal Percent: goal_percent
+    Half Percent Checks: half_percent_checks
+    Quarter Percent Checks: quarter_percent_checks
+    Canvas Size Increment: canvas_size_increment
+    Trap Fill Percent: trap_count
+"Paper Mario: The Thousand-Year Door":
+    "Paper Mario: The Thousand-Year Door": null
+    Locations: null
+    Name: null
+    Goal: null
+    Goal Crystal Stars: null
+    Palace Crystal Stars: null
+    Star Shuffle: null
+    Tattlesanity: null
+    Star Piecesanity: null
+    Shopsanity: null
+    Shop Purchase Limit: null
+    Shinesanity: null
+    Keysanity: null
+    Dazzle Rewards: null
+    Pit Items: null
+    Limit Chapter Logic: null
+    Blue Pipe Warp: null
+    Palace Skip: null
+    Skip Cutscenes: null
+    Disable Intermissions: null
+    Fast Travel: null
+    Always Succeed Conditions: null
+    Open West Side: null
+    Grubba Bribe Cost: null
+    Enemy Randomizer: null
+    Enemy Stat Scaling: null
+    Permanent Peekaboo: null
+    Full Run Bar: null
+    0 BP First Attack: null
+    Badge BP Cost: null
+    Badge FP Cost: null
+    Partner FP Cost: null
+    Music Settings: null
+    Block Visibility: null
+    Experience Multiplier: null
+    Starting HP: null
+    Starting FP: null
+    Starting BP: null
+    Starting Coins: null
+    Starting Partner: null
+    Yoshi Color: null
+Pizza Tower:
+    Pizza Tower: null
+    Locations: null
+    Name : null
+    Character: null
+    Toppin Count: null
+    Floor 1 Boss Toppins: null
+    Floor 2 Boss Toppins: null
+    Floor 3 Boss Toppins: null
+    Floor 4 Boss Toppins: null
+    Floor 5 Boss Toppins: null
+    Treasures Award Checks: null
+    Secrets Award Checks: null
+    S Ranks Award Checks: null
+    P Ranks Award Checks: null
+    Chef Tasks Award Checks: null
+    Shuffle Boss Keys: null
+    Shuffle Level Gates: null
+    Shuffle Boss Gates: null
+    Shuffle Secrets: null
+    Open World: null
+    Bonus Ladders: null
+    Randomize Moves: null
+    Randomize Transformations: null
+    Shuffle Lap 2 Portals: null
+    Pumpkin Checks: null
+    Pumpkin Count: null
+    Tricky Treat Door Pumpkins: null
+    Randomize Music: null
+    Snotty's Home Floor: null
+    Randomize Enemies: null
+PokePark:
+    PokePark: null
+    Locations: null
+    Name: null
+    Goal: null
+    Skygarden Prisma Requirement: null
+    Harder Power Competition AI: null
+    Separate Pokemon Locations by Zone: null
+    Starting Fast Travel Items: null
+    Starting Power Item Preset: null
+    In-Zone Roadblock Items: null
+    Remove Attraction Record Locations: null
+    Randomize Attraction Entrances: null
+    Unlock Fast Travel at Taxi Stops: null
+    Randomize Fast Travel Routes: null
+    Randomize Treehouse Gates: null
+    Randomize General Entrances: null
+    Mix Entrance Randomization Pools: null
+    Required Battle Win Streak: null
+    Remove Battle Power Competition Locations: null
+    Remove Chase Power Competition Locations: null
+    Remove Quiz Power Competition Locations: null
+    Remove Hide-and-Seek Power Competition Locations: null
+    Remove Errand Locations: null
+    Remove Miscellaneous Friendship Locations: null
+    Remove Legendary Pokemon Locations: null
+    Remove Power Training Locations: null
+    Remove Attraction Prisma Locations: null
+    Remove Pokemon Unlock Locations: null
+Pokemon Black and White:
+    Pokemon Black and White: yamlless
+    Locations: null
+    Name: null
+    Game Version: null
+    Goal: null
+    Randomize Wild Pokemon: null
+    Randomize Trainer Pokemon: null
+    Randomize Starter Pokemon: null
+    Randomize Static Pokemon: null
+    Randomize Gift Pokemon: null
+    Randomize Legendary Pokemon: null
+    Pokemon Randomization Adjustments: null
+    Randomize Base Stats: null
+    Randomize Evolutions: null
+    Randomize Types: null
+    Randomize Level Up Movesets: null
+    "Randomize TM/HM Compatibility": null
+    Randomize Catch Rates: null
+    Stats Randomization Adjustments: null
+    Randomize Move Data: null
+    Randomize Type Chart: null
+    Move Data Randomization Adjustments: null
+    Shuffle Badge Rewards: null
+    Shuffle TM Rewards: null
+    Dexsanity: null
+    Seensanity: null
+    Formsanity: null
+    Shinysanity: null
+    Dexcountsanity: null
+    Season Control: null
+    Modify Item Pool: null
+    Modify Logic: null
+    Modify Encounter Rates: null
+    All Pokemon Seen: null
+    Replace Evolution Methods: null
+    Master Ball Seller: null
+    Funny Dialog: null
+    Start Inventory: null
+Pokemon Crystal:
+    Pokemon Crystal: yamlless
+    Locations: null
+    Name: null
+    Goal: null
+    Johto Only: null
+    Elite Four Requirement: null
+    Elite Four Count: null
+    Red Requirement: null
+    Red Count: null
+    Mt. Silver Requirement: null
+    Mt. Silver Count: null
+    Radio Tower Requirement: null
+    Radio Tower Count: null
+    Route 44 Access Requirement: null
+    Route 44 Access Count: null
+    Magnet Train Access: null
+    Randomize Starting Town: null
+    Randomize Hidden Items: null
+    Require Itemfinder: null
+    Item Pool Fill: null
+    Add Missing Useful Items: null
+    Route 32 Access Condition: null
+    Dark Areas: null
+    Red Gyarados Access: null
+    Route 2 Access: null
+    Route 3 Access: null
+    Blackthorn Dark Cave Access: null
+    National Park Access: null
+    Route 42 Access: null
+    Mount Mortar Access: null
+    Route 12 Access: null
+    S.S. Aqua Access: null
+    Route 30 Access: null
+    Route 30 Battle: null
+    South Kanto Access: null
+    South Kanto Condition: null
+    Johto Trainersanity: null
+    Kanto Trainersanity: null
+    Randomize Wilds: null
+    Dexsanity: null
+    Shopsanity: null
+    Randomize Berry Trees: null
+    Randomize Pokedex: null
+    Randomize Pokemon Requests: null
+    Randomize Fly Unlocks: null
+    Randomize Bug Catching Contest: null
+    Randomize Starters: null
+    Encounter Grouping: null
+    Randomize Static Pokemon: null
+    Level Scaling: null
+    Randomize Trades: null
+    Randomize Trainer Parties: null
+    Randomize Learnsets: null
+    Physical/Special Split: null
+    Randomize TM Moves: null
+    HM Compatibility: null
+    Randomize Base Stats: null
+    Randomize Types: null
+    Randomize Music: null
+    Early Fly: null
+    Require Flash: null
+    HM Badge Requirements: null
+    Remove Ilex Forest Cut Tree: null
+    Saffron Gatehouse Tea: null
+    East - West Underground: null
+    Undergrounds Require Power: null
+    All Pokemon Seen: null
+    Filler Trap Percentage: null
+    Enable Mischief: null
+    Grasssanity: null
+    Trainer Palette: null
+    Progressive Rods: null
+    Local Items: null
+Pokemon Emerald:
+    Pokemon Emerald: null
+    Locations: null
+    Name: null
+    Goal: null
+    Randomize Badges: null
+    Randomize HMs: null
+    Randomize Bikes: null
+    Randomize Event Tickets: null
+    Randomize Fishing Rods: null
+    Randomize Overworld Items: null
+    Randomize Hidden Items: null
+    Randomize NPC Gifts: null
+    Randomize Berry Trees: null
+    Dexsanity: null
+    Dexsanity Encounter Types: null
+    Trainersanity: null
+    Item Pool Type: null
+    Require Itemfinder: null
+    Require Flash: null
+    Elite Four Requirement: null
+    Elite Four Count: null
+    Norman Requirement: null
+    Norman Count: null
+    Legendary Hunt Count: null
+    Randomize Wild Pokemon: null
+    Wild Encounter Blacklist: null
+    Randomize Starters: null
+    Randomize Trainer Parties: null
+    Trainer Party Blacklist: null
+    Force Fully Evolved: null
+    Randomize Legendary Encounters: null
+    Randomize Misc Pokemon: null
+    Randomize Types: null
+    Randomize Abilities: null
+    Level Up Moves: null
+    Move Match Type Bias: null
+    Move Normal Type Bias: null
+    TM/Tutor Compatibility: null
+    HM Compatibility: null
+    TM/Tutor Moves: null
+    Reusable TMs and Tutors: null
+    Minimum Catch Rate: null
+    Guaranteed Catch: null
+    Normalize Encounter Rates: null
+    Exp Modifier: null
+    Blind Trainers: null
+    Purge Spinners: null
+    Match Trainer Levels: null
+    Match Trainer Levels Modifier: null
+    Double Battle Chance: null
+    Better Shops: null
+    Extra Boulders: null
+    Extra Bumpy Slope: null
+    Modify Route 118: null
+    Free Fly Location: null
+    HM Requirements: null
+    Randomize Music: null
+    Randomize Fanfares: null
+    Local Items: null
+Pokemon FireRed and LeafGreen:
+    Pokemon FireRed and LeafGreen: yamlless
+    Locations: null
+    Name: null
+    Game Version: null
+    Goal: null
+    Kanto Only: null
+    Random Starting Town: null
+    Shuffle Dungeon Entrances: null
+    Shuffle Hidden Items: null
+    Extra Key Items: null
+    Shopsanity: null
+    Vending Machines: null
+    Prizesanity: null
+    Shop Prices: null
+    Kanto Trainersanity: null
+    Sevii Trainersanity: null
+    Dexsanity: null
+    Famesanity: null
+    Shuffle Pokedex: null
+    Shuffle TM Case: null
+    Shuffle Jumping Shoes: null
+    Silph Co. Card Key: null
+    Sevii Island Passes: null
+    Fishing Rods: null
+    Split Teas: null
+    Gym Keys: null
+    Itemfinder Required: null
+    Flash Required: null
+    Acrobatic Bicycle: null
+    Oak's Aide Route 2: null
+    Oak's Aide Route 10: null
+    Oak's Aide Route 11: null
+    Oak's Aide Route 16: null
+    Oak's Aide Route 15: null
+    Pokemon Lab Fossil Count: null
+    Viridian City Roadblock: null
+    Pewter City Roadblock: null
+    Digletts Cave Roadblock: null
+    Block Underground Paths: null
+    Route 9 Roadblock: null
+    Route 10 Waterfall: null
+    Route 12 Boulders: null
+    Route 12 Rocks: null
+    Route 16 Rock: null
+    Victory Road Rocks: null
+    Early Gossipers: null
+    Additional Dark Caves: null
+    Viridian Gym Requirement: null
+    Viridian Gym Count: null
+    Route 22 Gate Requirement: null
+    Route 22 Gate Count: null
+    Route 23 Guard Requirement: null
+    Route 23 Guard Count: null
+    Elite Four Requirement: null
+    Elite Four Count: null
+    Elite Four Rematch Requirement: null
+    Elite Four Rematch Count: null
+    Cerulean Cave Requirement: null
+    Cerulean Cave Count: null
+    HM Compatibility: null
+    Randomize Wild Pokemon: null
+    Wild Pokemon Groups: null
+    Randomize Starters: null
+    Randomize Trainer Parties: null
+    Randomize Legendary Pokemon: null
+    Randomize Misc Pokemon: null
+    Randomize Types: null
+    Randomize Abilities: null
+    Randomize Base Stats: null
+    Randomize Moves: null
+    Move Match Type Bias: null
+    Move Normal Type Bias: null
+    Physical/Special Split: null
+    Randomize Move Types: null
+    Randomize TM/Tutor Moves: null
+    TM/Tutor Compatibility: null
+    Randomize Music: null
+    Randomize Fanfares: null
+    Local Items: null
+Pokemon Ranger (Quest):
+    Pokemon Ranger (Quest): null
+    Locations: null
+    Name: null
+    Goal Amount: null
+Pokemon Red and Blue:
+    Pokemon Red and Blue: null
+    Locations: null
+    Name: null
+    Game Version: null
+    Elite Four Badges Condition: null
+    Elite Four Pokedex Condition: null
+    Route 23 Condition: null
+    Route 22 Gate Condition: null
+    Viridian Gym Condition: null
+    Cerulean Cave Badges Condition: null
+    Cerulean Cave Key Items Condition: null
+    Route 3 Condition: null
+    Second Fossil Check Condition: null
+    Old Man: null
+    Badgesanity: null
+    Tea: null
+    Extra Key Items: null
+    Split Card Key: null
+    Extra Strength Boulders: null
+    Require Item Finder: null
+    Randomize Hidden Items: null
+    Prizesanity: null
+    Trainersanity: null
+    Dexsanity: null
+    Oak's Aide Route 2: null
+    Oak's Aide Route 11: null
+    Oak's Aide Route 15: null
+    Stonesanity: null
+    Warp Tile Shuffle: null
+    Minimum Steps Between Encounters: null
+    Exp Modifier: null
+    Randomize Wild Pokemon: null
+    Area 1-to-1 Mapping: null
+    Randomize Starter Pokemon: null
+    Randomize Static Pokemon: null
+    Randomize Legendary Pokemon: null
+    Randomize Pokemon Stats: null
+    Randomize Trainer Parties: null
+    Trainer Legendaries: null
+    Move Balancing: null
+    Randomize Pokemon Movesets: null
+    Same Type Attack Bonus: null
+    TM Same-Type Compatibility: null
+    TM Normal-Type Compatibility: null
+    TM Other-Type Compatibility: null
+    HM Same-Type Compatibility: null
+    HM Normal-Type Compatibility: null
+    HM Other-Type Compatibility: null
+    Pokemon Types: null
+    Secondary Type Chance: null
+    Safari Zone Normal Battles: null
+    Better Shops: null
+    Master Ball Price: null
+Raft:
+    Raft: null
+    Locations: null
+    Name: null
+Rain World:
+    Rain World: null
+    Locations: null
+    Name: null
+    More Slugcats Expansion?: null
+    Campaign: null
+    Victory condition: null
+    Food quest: null
+    Expanded food quest: null
+    Sheltersanity: null
+    Karma Flowers: null
+    Dev tokens: null
+Risk of Rain 2:
+    Risk of Rain 2: null
+    Locations: null
+    Name: null
+    Game Mode: null
+    Victory Condition: null
+    Total Locations: null
+    Chests per Environment: null
+    Shrines per Environment: null
+    Scavenger per Environment: null
+    Radio Scanners per Environment: null
+    Newts Per Environment: null
+    Total Revives as percentage: null
+    Final Stage Death is Win: null
+    Enable DLC - SOTV: null
+    Enable DLC - SOTS: null
+    Require Stages: null
+    Progressive Stages: null
+    Item Pickup Step: null
+    Enable Trap Items: null
+    Enable Lunar Item Shuffling: null
+    Item Weights: null
+Satisfactory:
+    Satisfactory: yamlless
+    Locations: null
+    Name: null
+    Select your Goals: null
+    Final Space Elevator Phase in logic: null
+    AWESOME Sink points total: null
+    AWESOME Sink points per minute: null
+    Exploration Collectables: null
+    Hard Drive Progression Items: null
+    "Free Samples: Buildings": null
+    "Free Samples: Parts": null
+    Starting Goodies Presets: null
+    MAM Placement: null
+    AWESOME Stuff Placement: null
+    EnergyLink Placement: null
+    Milestone cost multiplier %: null
+    Trap Chance: null
+    Trap Presets: null
+    Randomize Default Part Recipes: null
+Saving Princess:
+    Saving Princess: null
+    Locations: null
+    Name: null
+    Expanded Item Pool: null
+    Trap Chance: null
+    Cliff Weapon Upgrade: null
+Secret of Evermore:
+    Secret of Evermore: null
+    Locations: null
+    Name: null
+    Difficulty: null
+    Energy Core: null
+    Required Fragments: null
+    Available Fragments: null
+    Money Modifier: null
+    Exp Modifier: null
+    Sequence Breaks: null
+    Fix Infinite Ammo: null
+    Fix Wings Glitch: null
+    Short Boss Rush: null
+    Ingredienizer: null
+    Sniff Ingredients: null
+    Callbeadamizer: null
+    Doggomizer: null
+    Trap Count: null
+    OHKO Trap Chance: null
+shapez:
+    shapez: yamlless
+    Locations: null
+    Name: null
+    Goal: null
+    Goal amount: null
+    Required shapes multiplier: null
+    Allow floating layers: null
+    Randomize level requirements: null
+    Randomize upgrade requirements: null
+    Randomize level logic: null
+    Randomize upgrade logic: null
+    Throughput levels ratio: null
+    Complexity growth gradient: null
+    Same late upgrade requirements: null
+    Early balancer, tunnel, and trash: null
+    Include Achievements: null
+    Exclude long playtime achievements: null
+    Shapesanity amount: null
+    Traps Percentage: null
+    Include Whacky Upgrades: null
+    Split Inventory Draining Trap: null
+    Toolbar Shuffling: null
+Shivers:
+    Shivers: null
+    Locations: null
+    Name: null
+    Number of Ixupi Captures Needed: ixupi_captures_needed
+    Lobby Access: lobby_access
+    Include Information Plaques: include_information_plaques
+    Early Lightning: early_lightning
+    Location of Pot Pieces: location_pot_pieces
+    Full Pots: full_pots
+    Ixupi Captures are Priority: ixupi_captures_priority
+Slay the Spire:
+    Slay the Spire: null
+    Locations: null
+    Name: null
+    Character: null
+    Pick Number of Characters: null
+    Final Act: null
+    Downfall: null
+    Ascension: null
+    Trap Chance: null
+    Campfire Sanity: null
+    Gold Sanity: null
+    Potion Sanity: null
+    Shop Sanity: null
+    Shop Card Slots: null
+    Shop Neutral Card Slots: null
+    Shop Relic Slots: null
+    Shop Potion Slots: null
+    Shop Remove Slots: null
+    Shop Sanity Costs: null
+    Seeded Run: null
+"SMW: Spicy Mycena Waffles":
+    "SMW: Spicy Mycena Waffles": null
+    Locations: null
+    Name: null
+    Goal: null
+    Boss Shuffle: null
+    Enemy Shuffle: null
+    Energy Link: null
+    Ability Shuffle: null
+    Game Logic Difficulty: null
+    Inventory Yoshi Logic: null
+    Yoshi Egg Count: null
+    Required Percentage of Golden Yoshi Eggs: null
+    Dragon Coin Checks: null
+    3up Moon Checks: null
+    Hidden 1-Up Checks: null
+    Star Block Checks: null
+    Midway Point Checks: null
+    Room Checks: null
+    Block Checks: null
+    Bowser Castle Rooms: null
+    Random Level Effects: null
+    Starting Location: null
+    Map Teleport Shuffle: null
+    Map Transition Shuffle: null
+    Carryless Exit Count: null
+    Swap Exit Count: null
+    Swap Donut GH Exits: null
+    Trap Fill Percentage: null
+    Ice Trap Weight: null
+    Stun Trap Weight: null
+    Literature Trap Weight: null
+    Timer Trap Weight: null
+    Reverse Trap Weight: null
+    Thwimp Trap Weight: null
+    Fishin' Boo Trap Weight: null
+    Screen Flip Trap Weight: null
+    Sticky Floor Trap Weight: null
+    Sticky Hands Trap Weight: null
+    Pixelate Trap Weight: null
+    Spotlight Trap Weight: null
+    Bullet Time Trap Weight: null
+    Invisibility Trap Weight: null
+    Empty Item Box Trap Weight: null
+    Music Shuffle: null
+    Sound Effect Shuffle: null
+    Mario Palette: null
+SMZ3:
+    SMZ3: null
+    Locations: null
+    Name: null
+    Sword Location: sword_location
+    Goal: goal
+    Key Shuffle: key_shuffle
+    Open Tower: open_tower
+    Ganon Vulnerable: ganon_vulnerable
+    Open Tourian: open_tourian
+Sonic Adventure 2 Battle:
+    Sonic Adventure 2 Battle: null
+    Locations: null
+    Name: null
+    Goal: null
+    Boss Rush Shuffle: null
+    Minigame Madness Trap Requirement: null
+    Minigame Madness Trap Minimum: null
+    Ring Loss: null
+    Emblem Percentage for Cannon's Core: null
+    Number of Level Gates: null
+    Level Gate Distribution: null
+    Level Gate Costs: null
+    Keysanity: null
+    Whistlesanity: null
+    Beetlesanity: null
+    Omosanity: null
+    Animalsanity: null
+    Itemboxsanity: null
+    Bigsanity: null
+    Kart Race Checks: null
+    Black Market Slots: null
+    Black Market Unlock Costs: null
+    Black Market Price Multiplier: null
+    Chao Race Difficulty: null
+    Chao Karate Difficulty: null
+    Chao Stats: null
+    Chao Stats Frequency: null
+    Junk Fill Percentage: null
+    Trap Fill Percentage: null
+    OmoTrap Weight: null
+    Chaos Control Trap Weight: null
+    Confusion Trap Weight: null
+    Tiny Trap Weight: null
+    Gravity Trap Weight: null
+    Exposition Trap Weight: null
+    Ice Trap Weight: null
+    Slow Trap Weight: null
+    Cutscene Trap Weight: null
+    Reverse Trap Weight: null
+    Literature Trap Weight: null
+    Controller Drift Trap Weight: null
+    Poison Trap Weight: null
+    Bee Trap Weight: null
+    Pong Trap Weight: null
+    Breakout Trap Weight: null
+    Fishing Trap Weight: null
+    Trivia Trap Weight: null
+    Pokemon Trivia Trap Weight: null
+    Pokemon Count Trap Weight: null
+    Number Sequence Trap Weight: null
+    Light Up Path Trap Weight: null
+    Pinball Trap Weight: null
+    Math Quiz Trap Weight: null
+    Snake Trap Weight: null
+    Input Sequence Trap Weight: null
+    Music Shuffle Type: null
+    Narrator: null
+    Sonic Mission Count: null
+    Shadow Mission Count: null
+    Tails Mission Count: null
+    Eggman Mission Count: null
+    Knuckles Mission Count: null
+    Rouge Mission Count: null
+    Kart Mission Count: null
+    Cannon's Core Mission Count: null
+Sonic Adventure DX:
+    Sonic Adventure DX: null
+    Locations: null
+    Name: null
+    Goal Requires Levels: null
+    Level Requirement Percentage: null
+    Goal Requires Chaos Emeralds: null
+    Goal Requires Emblems: null
+    Max Emblem Cap: null
+    Emblem Requirement Percentage: null
+    Goal Requires Missions: null
+    Mission Requirement Percentage: null
+    Goal Requires Bosses: null
+    Boss Requirement Percentage: null
+    Starting Character: null
+    Entrance Randomizer: null
+    Ring Loss: null
+    "Sonic's Action Stage Missions": null
+    "Tails' Action Stage Missions": null
+    "Knuckles' Action Stage Missions": null
+    "Amy's Action Stage Missions": null
+    "Big's Action Stage Missions": null
+    "Gamma's Action Stage Missions": null
+    Music Shuffle: null
+    Boss Checks: null
+    Unify Chaos 4: null
+    Unify Chaos 6: null
+    Unify Egg Hornet: null
+    Field Emblems Checks: null
+    Secret Chao Egg Checks: null
+    Enable Mission Checks: null
+    Twinkle Circuit Check: null
+    Sand Hill Check: null
+    Sky Chase Checks: null
+    EnemySanityList: null
+    Include Missable Capsules: null
+    CapsuleSanityList: null
+    Fish Sanity: null
+    Lazy Fishing: null
+    Junk Fill Percentage: null
+    Trap Fill Percentage: null
+    Ice Trap Weight: null
+    Spring Trap Weight: null
+    Police Trap Weight: null
+    Buyon Trap Weight: null
+    Reverse Controls Trap Weight: null
+    Gravity Trap Weight: null
+    Reverse Control Trap Duration: null
+    Traps and filler on Boss Fights: null
+    Traps and filler on Perfect Chaos Fight: null
+    Egg Carrier starts transformed: null
+Starcraft 2:
+    Starcraft 2: null
+    Locations: null
+    Name: null
+    Maximum Campaign Size: null
+    Game Difficulty: null
+    Mission Order: null
+    Required Tactics: null
+    Select Playable Races: null
+    Enabled Campaigns: null
+    Enable Race-Swapped Mission Variants: null
+    Key Mode: null
+    Kerrigan Presence: null
+    Spear of Adun Presence: null
+    Maximum number of upgrades per unit/structure: null
+    Shuffle No-Build Missions: null
+    Exclude Very Hard Missions: null
+    Exclude Overpowered Items: null
+    Allow Unit Nerfs: null
+Stardew Valley:
+    Stardew Valley: null
+    Locations: null
+    Name: null
+    Goal: Goal
+    Farm Type: farm_type
+    Bundle Randomization: bundle_randomization
+    Bundle Per Room: bundle_per_room
+    Bundle Price: bundle_price
+    Entrance Randomization: entrance_randomization
+    Start Without: start_without
+    Season Randomization: season_randomization
+    Cropsanity: cropsanity
+    Backpack Size: backpack_size
+    Tool Progression: tool_progression
+    Skill Progression: skill_progression
+    Building Progression: building_progression
+    Festival Locations: festival_locations
+    Elevator Progression: elevator_progression
+    Special Order Locations: special_order_locations
+    Quest Locations: quest_locations
+    Fishsanity: fishsanity
+    Museumsanity: museumsanity
+    Monstersanity: monstersanity
+    Shipsanity: Shipsanity
+    Eatsanity: Eatsanity
+    Cooksanity: Cooksanity
+    Chefsanity: Chefsanity
+    Craftsanity: Craftsanity
+    Secretsanity: Secretsanity
+    Hatsanity: Hatsanity
+    Friendsanity: Friendsanity
+    Friendsanity Heart Size: friendsanity_heart_size
+    Moviesanity: Moviesanity
+    Booksanity: Booksanity
+    Walnutsanity: Walnutsanity
+    Exclude Ginger Island: exclude_ginger_island
+    Starting Gold: starting_money
+    Profit Margin: profit_margin
+    Experience Multiplier: experience_multiplier
+    Friendship Multiplier: friendship_multiplier
+    Debris Multiplier: debris_multiplier
+    Number of Movement Buffs: movement_buff_number
+    Trap Difficulty: trap_difficulty
+Subnautica:
+    Subnautica: null
+    Locations: null
+    Name: null
+    Swim Rule: swim_rule
+    Early Seaglide: early_seaglide
+    Free Samples: free_samples
+    Goal: goal
+    Creature Scans: creature_scans
+    Aggressive Creature Scan Logic: creature_scan_logic
+Super Mario 64:
+    Super Mario 64: null
+    Locations: null
+    Name: null
+    Entrance Randomizer: area_rando
+    Bob-omb Buddy Checks: buddy_checks
+    Randomize 1Up !-Blocks: exclamation_boxes
+    Progressive Keys: progressive_keys
+    Enable 100 Coin Stars: enable_coin_stars
+    Enable Locked Paintings: enable_locked_paintings
+    Enable Move Randomizer: enable_move_rando
+    First Star Door Cost %: first_bowser_star_door_cost
+    Basement Star Door %: basement_star_door_cost
+    Second Floor Star Door %: second_floor_star_door_cost
+    MIPS 1 Star %: mips1_cost
+    MIPS 2 Star %: mips2_cost
+    Endless Stairs Star %: stars_to_finish
+    Completion Goal: completion_type
+    Local Items: null
+Super Mario Land 2:
+    Super Mario Land 2: null
+    Locations: null
+    Name: null
+    Shuffle Golden Coins: shuffle_golden_coins
+    Golden Coins Required: required_golden_coins
+    Mario Coin Fragment Percentage: mario_coin_fragment_percentage
+    Mario Coin Fragments Required Percentage: mario_coin_fragments_required_percentage
+    Coinsanity: coinsanity
+    Coinsanity Checks: coinsanity_checks
+    Shuffle Pipe Traversal: shuffle_pipe_traversal
+    Auto Scroll Mode: auto_scroll_mode
+    Auto Scroll Chance: auto_scroll_chances
+    Difficulty Mode: difficulty_mode
+    Randomize Enemies: randomize_enemies
+    Randomize Platforms: randomize_platforms
+    Randomize Music: randomize_music
+    Energy Link: energy_link
+Super Mario World:
+    Super Mario World: null
+    Locations: null
+    Name: null
+    Goal: goal
+    Bosses Required: bosses_required
+    Max Number of Yoshi Eggs: max_yoshi_egg_cap
+    Required Percentage of Yoshi Eggs: percentage_of_yoshi_eggs
+    Dragon Coin Checks: dragon_coin_checks
+    3up Moon Checks: moon_checks
+    Hidden 1-Up Checks: hidden_1up_checks
+    Bonus Block Checks: bonus_block_checks
+    Blocksanity: blocksanity
+    Bowser Castle Rooms: bowser_castle_rooms
+    Level Shuffle: level_shuffle
+    Exclude Special Zone: exclude_special_zone
+    Boss Shuffle: boss_shuffle
+    Swap Donut GH Exits: swap_donut_gh_exits
+    Trap Fill Percentage: trap_fill_percentage
+    Ice Trap Weight: ice_trap_weight
+    Stun Trap Weight: stun_trap_weight
+    Literature Trap Weight: literature_trap_weight
+    Timer Trap Weight: timer_trap_weight
+    Reverse Trap Weight: reverse_trap_weight
+    Thwimp Trap Weight: thwimp_trap_weight
+    Early Climb: early_climb
+    Music Shuffle: music_shuffle
+    Sound Effect Shuffle: sfx_shuffle
+    Mario Palette: mario_palette
+    Level Palette Shuffle: level_palette_shuffle
+    Overworld Palette Shuffle: overworld_palette_shuffle
+    Starting Life Count: starting_life_count
+Terraria:
+    Terraria: null
+    Locations: null
+    Name: null
+    Goal: goal
+    Early Pre-Hardmode Achievements: early_achievements
+    Normal Achievements: normal_achievements
+    Grindy Achievements: grindy_achievements
+The Legend of Zelda:
+    The Legend of Zelda: null
+    Locations: null
+    Name: null
+    Expanded Item Pool: ExpandedPool
+    Triforce Locations: TriforceLocations
+    Starting Position: StartingPosition
+The Legend of Zelda - Oracle of Seasons:
+    The Legend of Zelda - Oracle of Seasons: null
+    Locations: null
+    Name: null
+    Goal: null
+    Logic Difficulty: null
+    Rupee Old Men: null
+    Deterministic Gasha Locations: null
+    Secret Locations: null
+    Shuffle Essences: null
+    Normalize Horon Village Season: null
+    Animal Companion: null
+    Shuffle Subrosia Portals: null
+    Shuffle Dungeons: null
+    Default Seed Type: null
+    Duplicate Seed Tree: null
+    Keysanity (Small Keys): null
+    Keysanity (Boss Keys): null
+    Maps & Compasses Outside Dungeon: null
+    Randomize Samasa Desert Gate Code: null
+    Shop Prices: null
+    Enforce Potion in Shop: null
+The Messenger:
+    The Messenger: null
+    Locations: null
+    Name: null
+    Shuffle Mega Time Shards: shuffle_shards
+    Early Meditation: early_meditation
+    Available Starting Portals: available_portals
+    Shuffle Portal Outputs: shuffle_portals
+    Goal: goal
+    Music Box Gauntlet: music_box
+    Total Power Seals: total_seals
+    Percent Seals Required: percent_seals_required
+The Wind Waker:
+    The Wind Waker: null
+    Locations: null
+    Name: null
+    Dungeons: progression_dungeons
+    Tingle Chests: progression_tingle_chests
+    Dungeon Secrets: progression_dungeon_secrets
+    Puzzle Secret Caves: progression_puzzle_secret_caves
+    Combat Secret Caves: progression_combat_secret_caves
+    Savage Labyrinth: progression_savage_labyrinth
+    Great Fairies: progression_great_fairies
+    Short Sidequests: progression_short_sidequests
+    Long Sidequests: progression_long_sidequests
+    Spoils Trading: progression_spoils_trading
+    Minigames: progression_minigames
+    Battlesquid Minigame: progression_battlesquid
+    Free Gifts: progression_free_gifts
+    Mail: progression_mail
+    Lookout Platforms and Rafts: progression_platforms_rafts
+    Submarines: progression_submarines
+    Eye Reef Chests: progression_eye_reef_chests
+    Big Octos and Gunboats: progression_big_octos_gunboats
+    Sunken Treasure (From Triforce Charts): progression_triforce_charts
+    Sunken Treasure (From Treasure Charts): progression_treasure_charts
+    Expensive Purchases: progression_expensive_purchases
+    Island Puzzles: progression_island_puzzles
+    Miscellaneous: progression_misc
+    Randomize Small Keys: randomize_smallkeys
+    Randomize Big Keys: randomize_bigkeys
+    Sword Mode: sword_mode
+    Required Bosses Mode: required_bosses
+    Number of Required Bosses: num_required_bosses
+    Chest Type Matches Contents: chest_type_matches_contents
+    Obscure Tricks Required: logic_obscurity
+    Precise Tricks Required: logic_precision
+    Randomize Dungeons: randomize_dungeon_entrances
+    Randomize Secret Caves: randomize_secret_cave_entrances
+    Randomize Nested Minibosses: randomize_miniboss_entrances
+    Randomize Nested Bosses: randomize_boss_entrances
+    Randomize Inner Secret Caves: randomize_secret_cave_inner_entrances
+    Randomize Fairy Fountains: randomize_fairy_fountain_entrances
+    Mix Entrances: mix_entrances
+    Randomize Starting Island: randomize_starting_island
+    Randomize Charts: randomize_charts
+    Add Shortcut Warps Between Dungeons: add_shortcut_warps_between_dungeons
+    Skip Boss Rematches: skip_rematch_bosses
+    Start Inventory from Pool: start_inventory_from_pool
+The Witness:
+    The Witness: null
+    Locations: null
+    Name: null
+    Puzzle Randomization: puzzle_randomization
+    Shuffle Symbols: shuffle_symbols
+    Shuffle Doors: shuffle_doors
+    Door Groupings: door_groupings
+    Shuffle Boat: shuffle_boat
+    Shuffle Lasers: shuffle_lasers
+    Disable non randomized puzzles: disable_non_randomized_puzzles
+    Shuffle Discarded Panels: shuffle_discarded_panels
+    Shuffle Vault Boxes: shuffle_vault_boxes
+    Obelisk Keys: obelisk_keys
+    Unlockable Fast Travel Points: unlockable_warps
+    Shuffle Environmental Puzzles: shuffle_EPs
+    Victory Condition: victory_condition
+    Required Lasers for Mountain Entry: mountain_lasers
+    Required Lasers for Challenge: challenge_lasers
+    Total Panel Hunt panels: panel_hunt_total
+    Percentage of required Panel Hunt panels: panel_hunt_required_percentage
+    Force postgame in Panel Hunt: panel_hunt_postgame
+    Early Caves: early_caves
+    Trap Percentage: trap_percentage
+    Puzzle Skips: puzzle_skip_amount
+    Hints on Audio Logs: hint_amount
+    Vague Hints: vague_hints
+    Area Hint Percentage: area_hint_percentage
+    Laser Hints: laser_hints
+Timespinner:
+    Timespinner: yamlless
+    Locations: null
+    Name: null
+    Eye Spy: null
+    Quick seed: null
+    Specific Keycards: null
+    Inverted: null
+    Gyre Archives: null
+    Cantoran: null
+    Lore Checks: null
+    Boss Randomization: null
+    Damage Rando: null
+    Shop Inventory: null
+    Enter Sandman: null
+    Dad Percent: null
+    Rising Tides: null
+    Unchained Keys: null
+    Prism Break: null
+    Lock Key Amadeus: null
+    Risky Warps: null
+    Pyramid Start: null
+    Gate Keep: null
+    Royal Roadblock: null
+    Pure Torcher: null
+TUNIC:
+    TUNIC: yamlless
+    Locations: null
+    Name: null
+    Start With Sword: start_with_sword
+    Hexagon Quest: hexagon_quest
+    Breakable Shuffle: breakable_shuffle
+    More Combat Logic: combat_logic
+    Entrance Rando: entrance_rando
+    Laurels Location: laurels_location
+    Laurels Zips Logic: laurels_zips
+    Ice Grapple Logic: ice_grappling
+    Ladder Storage Logic: ladder_storage
+    Gold Hexagons Required: hexagon_goal
+    Percentage of Extra Gold Hexagons: extra_hexagon_percentage
+    Hexagon Quest Ability Unlocks: hexagon_quest_ability_type
+    Keys Behind Bosses: keys_behind_bosses
+    Shuffle Fuses: shuffle_fuses
+Undertale:
+    Undertale: null
+    Locations: null
+    Name: null
+    Required Route: null
+    Starting Area: null
+    Key Piece Hunt: null
+    Key Piece Amount: null
+    Randomize LOVE: null
+    Randomize Stats: null
+    Include Temy Armor: null
+    Progressive Armor: null
+    Progressive Weapons: null
+    Randomize Item Button: null
+VVVVVV:
+    VVVVVV: null
+    Locations: null
+    Name: null
+    Area Randomizer: area_rando
+Wargroove:
+    Wargroove: null
+    Locations: null
+    Name: null
+    Commander Choice: commander_choice
+    Player Sacrifice Limit: player_sacrifice_limit
+    Player Summon Limit: player_summon_limit
+    AI Sacrifice Limit: ai_sacrifice_limit
+    AI Summon Limit: ai_summon_limit
+Yacht Dice:
+    Yacht Dice: null
+    Locations: null
+    Name: null
+    Game difficulty: game_difficulty
+    Score for last check: score_for_last_check
+    Score for goal: score_for_goal
+    Minimal number of dice and rolls in pool: minimal_number_of_dice_and_rolls
+    Number of dice fragments per dice: number_of_dice_fragments_per_dice
+    Number of roll fragments per roll: number_of_roll_fragments_per_roll
+    Number of alternative categories: alternative_categories
+    Weight of adding Dice: weight_of_dice
+    Weight of adding Roll: weight_of_roll
+    Weight of adding Fixed Score Multiplier: weight_of_fixed_score_multiplier
+    Weight of adding Step Score Multiplier: weight_of_step_score_multiplier
+    Weight of adding Category copy: weight_of_double_category
+    Weight of adding Points: weight_of_points
+    Size of points: points_size
+    Extra bonus in the pool: add_bonus_points
+    Extra story chapters in the pool: add_story_chapters
+    Story: which_story
+Yoshi's Island:
+    Yoshi's Island: null
+    Locations: null
+    Name: null
+    Starting World: starting_world
+    Starting Life Count: starting_lives
+    Goal: goal
+    Luigi Pieces Required: luigi_pieces_required
+    Minigame Reward Checks: minigame_checks
+    Include Extra Stages: extras_enabled
+    Split Extra Stages: split_extras
+    Split Bonus Games: split_bonus
+    Add Secret Lens: add_secretlens
+    Shuffle Middle Rings: shuffle_midrings
+    Stage Logic: stage_logic
+    Bosses Required for 6-8 Unlock: castle_open_condition
+    Bosses Required for 6-8 Clear: castle_clear_condition
+    Level Shuffle: level_shuffle
+    Boss Shuffle: boss_shuffle
+    Yoshi Colors: yoshi_colors
+    Singularity Yoshi Color: yoshi_singularity_color
+Yu-Gi-Oh! 2006:
+    Yu-Gi-Oh! 2006: null
+    Locations: null
+    Name: null
+    Structure Deck: structure_deck
+    Banlist: banlist
+    Final Campaign Boss unlock Condition: final_campaign_boss_unlock_condition
+    Final Campaign Boss challenges unlock amount: final_campaign_boss_challenges
+    Final Campaign Boss campaign opponent unlock amount: final_campaign_boss_campaign_opponents
+    Fourth Tier 5 Campaign Boss campaign opponent unlock amount: fourth_tier_5_campaign_boss_campaign_opponents
+    Third Tier 5 Campaign Boss campaign opponent unlock amount: third_tier_5_campaign_boss_campaign_opponents
+    Number of Challenges: number_of_challenges
+    Starting Money: starting_money
+    Money Reward Multiplier: money_reward_multiplier
+    Booster Pack Prices: booster_pack_prices
+    Add Empty Ban List: add_empty_banlist
+    Campaign Opponents Shuffle: campaign_opponents_shuffle
+    OCG Arts: ocg_arts
+Zillion:
+    Zillion: null
+    Locations: null
+    Name: null
+    continues: continues
+    floppies required: floppy_req
+    early scope: early_scope
+    jump levels: jump_levels
+    gun levels: gun_levels
+    randomize alarms: randomize_alarms
+    max level: max_level
+    start character: start_char
+    skill: skill
+    map generation: map_gen

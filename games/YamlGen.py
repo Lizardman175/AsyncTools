@@ -12,7 +12,7 @@ game = options.game
 slot = options.slot
 csv = options.csv
 
-with open("gameoption_whitelist.yaml", 'r') as file:
+with open("gameoption_map.yaml", 'r') as file:
     option_map = yaml.load(file, Loader=yaml.FullLoader)
 #TODO many core ones that I marked yamlless might not be
 # Handle invalid game

@@ -25,9 +25,9 @@ if option_map[game][game] == "yamlless":
     print(f"{game} has yamlless UT support, no yaml generated!")
     exit(0)
 
-option_map[game].remove(game)
-option_map[game].remove("Locations")
-option_map[game].remove("Name")
+del option_map[game][game]
+del option_map[game]["Locations"]
+del option_map[game]["Name"]
 
 with open(f'{game}.yaml') as file:
     base_yaml = yaml.safe_load(file)

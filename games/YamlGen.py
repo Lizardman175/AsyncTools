@@ -14,7 +14,7 @@ csv = options.csv
 
 with open("gameoption_map.yaml", 'r') as file:
     option_map = yaml.load(file, Loader=yaml.FullLoader)
-#TODO many core ones that I marked yamlless might not be
+
 # Handle invalid game
 if game not in option_map.keys():
     print(f"{game} is not supported")
@@ -26,8 +26,15 @@ if option_map[game][game] == "yamlless":
     exit(0)
 
 del option_map[game][game]
-del option_map[game]["Locations"]
-del option_map[game]["Name"]
+# yaml/sheet inconsistent with casing
+if "Locations" in option_map[game].keys():
+    del option_map[game]["Locations"]
+else:
+    del option_map[game]["locations"]
+if "Name" in option_map[game].keys():
+    del option_map[game]["Name"]
+else:
+    del option_map[game]["name"]
 
 with open(f'{game}.yaml') as file:
     base_yaml = yaml.safe_load(file)
@@ -66,7 +73,11 @@ for line in reader:
         for index in range(4, len(row)):
             if row[index] == "":
                 break
-            new_dict[game][csv_dict[index]] = row[index]
+            key = option_map[game][csv_dict[index]]
+            if key is None:
+                print (f"Game {game} unsupported")
+                exit(-1)
+            new_dict[game][key] = row[index]
         break
 
 if not slot_found:
@@ -75,3 +86,5 @@ if not slot_found:
 
 with open(f'{slot}.yaml', 'w') as file:
     yaml.dump(new_dict, file)
+
+print(f'Created file {slot}.yaml')

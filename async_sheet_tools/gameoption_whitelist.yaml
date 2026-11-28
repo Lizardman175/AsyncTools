@@ -65,6 +65,23 @@ A Link to the Past:
     - Shuffle Capacity Upgrades
     - Bombless Start
     - Tile Shuffle
+ANIMAL WELL:
+    - ANIMAL WELL
+    - Locations
+    - Name
+    - Goal
+    - Key Ring
+    - Matchbox
+    - Bunnies as Checks
+    - Fruitsanity
+    - Tanking Damage
+    - Bubble Jumping 
+    - Midair Disc Jumping
+    - Wheel Tricks
+    - Ball Throwing
+    - Flute Jumps
+    - Obscure Tricks
+    - Precise Tricks
 A Short Hike:
     - A Short Hike
     - Locations
@@ -75,6 +92,23 @@ A Short Hike:
     - Buckets
     - Golden Feather Progression
     - Coins per Filler Item
+A Space Archipelago:
+    - A Short Hike
+    - Locations
+    - Name
+    - Goal
+    - Start Planet
+    - Soft Logic
+    - Early Construction Slots
+    - Early Colony Ship
+    - Double Important Items
+    - Minimum General Science Pack Cost
+    - Maximum General Science Pack Cost
+    - Minimum Specialized Science Pack Cost
+    - Maximum Specialized Science Pack Cost
+    - Research Tree Layout
+    - Research With General Science
+    - Technology Cost Bias
 Adventure:
     - Adventure
     - Locations
@@ -146,6 +180,8 @@ Banjo-Tooie:
     - Randomize Honey B Rewards
     - Randomize Big Top Tickets
     - Randomize Green Relics
+    - Targitzan Slightly Sacred Chamber Green Relic Requirement
+    - Targitzan Boss Green Relic Requirement
     - Randomize Beans
     - Randomize Mumbo and Humba Magic
     - Randomize Stop n Swap
@@ -164,7 +200,6 @@ Banjo-Tooie:
     - Open GI Frontdoor
     - Signpost Hints
     - Signpost Move Hints
-    - Hint Clarity
     - Add Signpost Hints to Archipelago Hints
     - Speed Up Minigames
     - Tower of Tragedy Quiz
@@ -253,7 +288,9 @@ Candy Box 2:
     - Candy Box 2
     - locations
     - Name
+    - Goal Conditions
     - Entrance Randomisation
+    - Randomise Tower Entrance
     - Randomise X Potion
     - Starting Weapon
     - Progressive Jump
@@ -324,6 +361,11 @@ Celeste (Open World):
     - Include Core
     - Include B-Sides
     - Include C-Sides
+    - Dash Shuffle
+    - Climb Shuffle
+    - Crouch Shuffle
+    - Split Interactables
+    - Logic Difficulty
 Celeste 64:
     - Celeste 64
     - Locations
@@ -339,6 +381,7 @@ ChecksFinder:
     - ChecksFinder
     - Locations
     - Name
+    - Start Inventory
 Choo-Choo Charles:
     - Choo-Choo Charles
     - Locations
@@ -381,6 +424,54 @@ CrossCode:
     - Legendary Pool Weight
     - Consumable Weight
     - Drop Weight
+    - Trap Percentage
+Crystal Project:
+    - Crystal Project
+    - locations
+    - Name
+    - Goal
+    - Job count that unlocks Astley's throne room
+    - Clamshells needed to win
+    - Extra Clamshells in the pool
+    - Job Rando
+    - Starting Job Quantity
+    - Disable Sparks
+    - Kill Bosses Mode
+    - Shopsanity
+    - Regionsanity
+    - Regionsanity Starter Region Minimum Level
+    - Regionsanity Starter Region Maximum Level
+    - Home Point Hustle
+    - Regions to include in game
+    - Progressive Mount Mode
+    - Starting Level
+    - Level Gating
+    - Level Compared to Enemies
+    - Progressive Level Size
+    - Max Level
+    - Starting Passive Points
+    - Maximum Passive Points
+    - Passive Point Boost Size
+    - Key Mode
+    - Obscure Routes
+    - Hop To It
+    - Skip Quizard Quiz
+    - Prioritize Crystals
+    - Automatically Spend LP
+    - Automatically Equip Passives
+    - Easy Leveling
+    - Progressive Equipment
+    - Begin with Treasure Finder
+    - Begin with Area Maps
+    - Fill Full Map
+    - Skip Intro Crawl
+    - Include Summons in the item pool
+    - Include Scholar Abilities in the item pool
+    - Trap Likelihood
+    - Item Info Mode
+    - Percent of checks that must be collected to earn info on treasure and store icons.
+    - Randomize Music
+    - Use Mods
 Dark Cloud 1:
     - Dark Cloud 1
     - locations
@@ -538,15 +629,6 @@ Donkey Kong Country 2:
     - Rattly Palette
     - Squawks Palette
     - Quawks Palette
-Donkey Kong Country 3:
-    - Donkey Kong Country 3
-    - Locations
-    - Name
-    - Goal
-    - Krematoa Bonus Coins Cost
-    - Percentage of Banana Birds
-    - KONGsanity
-    - Level Shuffle
 DOOM 1993:
     - DOOM 1993
     - Locations
@@ -578,6 +660,16 @@ DOOM II:
     - Secret Levels
     - Split Backpack
     - Backpack Count
+Dragon Quest IX:
+    - Dragon Quest IX
+    - Locations
+    - Name
+    - Game Goal
+    - Randomize Skill Trees
+    - Shops
+    - Shop prices
+    - Shop Price Range Minimum
+    - Shop Price Range Maximum
 Dragon Warrior:
     - Dragon Warrior
     - Locations
@@ -650,6 +742,7 @@ Factorio - Space Age Without Space:
     - Free Samples Quality
     - Recipe Time
     - CraftSanity
+    - Free Power
     - World Generation
 Faxanadu:
     - Faxanadu
@@ -701,6 +794,9 @@ Final Fantasy Tactics Ivalice Island:
     - Sidequest Battles
     - Rare Battles
     - Chemist Placement
+    - Poach Locations
+    - Move-Find Item Locations
+    - Move-Find Item Location Logic
 Frogmonster:
     - Frogmonster
     - Locations
@@ -717,10 +813,15 @@ Funi Raccoon Game:
     - Name
     - Goal
     - Eurosanity
-    - Gemsanity
-    - Catsanity
+    - Jewelsanity
     - Hatsanity
-    - Dumpster Weight Blocking
+    - Lugh Quest Locking
+    - Trap Toggle
+    - Museum Threshold
+    - Act 2 Threshold
+    - Act 3 Threshold
+    - Act 4 Threshold
+    - Raccoon Color Randomization
 "Garfield Kart - Furious Racing":
     - "Garfield Kart - Furious Racing"
     - Locations
@@ -738,6 +839,19 @@ Funi Raccoon Game:
     - Stat Randomizer
     - Randomize Items
     - Lap Sanity
+Gato Roboto B-Side:
+    - Gato Roboto B-Side
+    - Locations
+    - Name
+    - Use Smallmech
+    - Use Watermech
+    - Gato Tech
+    - Nexus Start
+    - Aqueduct Goal
+    - Heater Core Goal
+    - Ventilation Goal
+    - Loresanity
+    - Bosssanity
 Gauntlet Legends:
     - Gauntlet Legends
     - Locations
@@ -759,6 +873,7 @@ Golden Sun The Lost Age:
     - Golden Sun The Lost Age
     - Locations
     - Name
+    - Goal
     - Djinn Hunt Count
     - Item Shuffle
     - Shortcut Mars Lighthouse
@@ -996,9 +1111,6 @@ Links Awakening DX:
     - Foreign Item Icons
     - Shuffle Nightmare Keys
     - Shuffle Small Keys
-    - Shuffle Maps
-    - Shuffle Compasses
-    - Shuffle Stone Beaks
     - Music
     - Shuffle Instruments
     - Stealing
@@ -1083,6 +1195,21 @@ Luigi's Mansion:
     - Spookiness
     - EnergyLink
     - Trap Percentage
+Manic Miners:
+    - Manic Miners
+    - Locations
+    - Name
+    - Victory Condition
+    - Target Level Count
+    - Target Times Are Locations
+    - Target Time Difficulty
+    - Crystal Targets Are Locations
+    - Progressive Items
+    - Miner Cap
+    - Include 'Standard' Campaign Levels
+    - Include 'Remastered' Campaign Levels
+    - Include 'Classic' Campaign Levels
+    - Include 'Baz's Mod' Campaign Levels
 Mario & Luigi Superstar Saga:
     - Mario & Luigi Superstar Saga
     - Locations
@@ -1123,6 +1250,12 @@ Mario Kart Double Dash:
     - Items for Everybody
     - Start Items per Character
     - Kart Upgrades
+    - Item Boxes as Locations
+    - Add Custom Item Boxes
+    - Shortcuts as Locations
+    - Frantic Items
+    - Guaranteed Items
+    - Trap Chance
 Mega Man 2:
     - Mega Man 2
     - Locations
@@ -1170,17 +1303,22 @@ Mega Man X2:
     - Mega Man X2
     - Locations
     - Name
+    - Energy Link
+    - Death Link
+    - Damage Link
     - Starting HP
     - Heart Tank Effectiveness
     - Boss Weakness Randomization
     - Boss Weakness Strictness
-    - Boss Randomize HP
-    - Pickupsanity
+    - Boss Randomize HP               
+    - Pickup Locations
     - Jammed Buster
+    - Enhancement Chips
+    - Shoryuken In Pool
+    - X-Hunter Base Open
+    - X-Hunter Base Medal Count
     - X-Hunter Base 4 Rematch count
-    - Base Levels Bundle Unlock
-    - Base Rules
-    - Base Medal Count
+    - X-Hunter Level Unlock
     - X-Hunters Medal Count
 Mega Man X3:
     - Mega Man X3
@@ -1232,11 +1370,11 @@ Nine Sols:
     - Logic Difficulty
     - Shuffle Sol Seals
     - Seals For Eigong
-    - randomize_shops
+    - Randomize Shops
     - Skip Soulscape Platforming
     - Jade Cost Maximum
     - First Root Node
-    - shuffle_some_root_nodes
+    - Shuffle Some Root Nodes
     - Shuffle Wall Climb
 Noita:
     - Noita
@@ -1250,41 +1388,6 @@ Noita:
     - Bosses as Location Checks
     - Extra Orbs
     - Shop Price Reduction
-Ocarina of Time:
-    - Ocarina of Time
-    - Locations
-    - Name
-    - Forest
-    - Kakariko Gate
-    - Open Door of Time
-    - Rainbow Bridge Requirement
-    - Starting Age
-    - Randomize Spawn Positions
-    - Shuffle Boss Entrances
-    - Triforce Hunt
-    - Required Triforce Pieces
-    - MQ Dungeon Mode
-    - MQ Dungeon Count
-    - Medallions Required for Bridge
-    - Dungeon Rewards Required for Bridge
-    - Boss Keys
-    - Ganon's Boss Key
-    - Medallions Required for Ganon's BK
-    - Dungeon Rewards Required for Ganon's BK
-    - Key Rings Mode
-    - Shopsanity
-    - Tokensanity
-    - Scrub Shuffle
-    - Shuffle Child Trade Item
-    - Shuffle Rupees & Hearts
-    - Shuffle Pots
-    - Shuffle Crates
-    - Shuffle Kokiri Sword
-    - Shuffle Ocarinas
-    - Skip Child Stealth
-    - Complete Mask Quest
-    - Adult Trade Sequence Start
-    - Logic Tricks
 Ori and the Blind Forest:
     - Ori and the Blind Forest
     - Locations
@@ -1305,9 +1408,11 @@ Ori and the Will of the Wisps:
     - Goal
     - Logic difficulty
     - Glitches
+    - Starting location
+    - Randomize Doors
     - Launch Fragments
     - Relic Count
-    - Remove Quests
+    - Quests
     - Glades Done
     - No Combat
     - No Trials
@@ -1394,26 +1499,6 @@ Paint:
     - Starting Coins
     - Starting Partner
     - Yoshi Color
-Peggle Deluxe:
-    - Peggle Deluxe
-    - Locations
-    - Name
-    - Goal
-    - Master Count
-    - Level Count
-    - Include Full Clears
-    - Maximum Starting Ball Count
-    - Useful Item Percentage
-Peggle Nights:
-    - Peggle Nights
-    - Locations
-    - Name
-    - Goal
-    - Master Count
-    - Level Count
-    - Include Full Clears
-    - Maximum Starting Ball Count
-    - Useful Item Percentage
 Pizza Tower:
     - Pizza Tower
     - Locations
@@ -1445,6 +1530,35 @@ Pizza Tower:
     - Randomize Music
     - Snotty's Home Floor
     - Randomize Enemies
+PokePark:
+    - PokePark
+    - Locations
+    - Name
+    - Goal
+    - Skygarden Prisma Requirement
+    - Harder Power Competition AI
+    - Separate Pokemon Locations by Zone
+    - Starting Fast Travel Items
+    - Starting Power Item Preset
+    - In-Zone Roadblock Items
+    - Remove Attraction Record Locations
+    - Randomize Attraction Entrances
+    - Unlock Fast Travel at Taxi Stops
+    - Randomize Fast Travel Routes
+    - Randomize Treehouse Gates
+    - Randomize General Entrances
+    - Mix Entrance Randomization Pools
+    - Required Battle Win Streak
+    - Remove Battle Power Competition Locations
+    - Remove Chase Power Competition Locations
+    - Remove Quiz Power Competition Locations
+    - Remove Hide-and-Seek Power Competition Locations
+    - Remove Errand Locations
+    - Remove Miscellaneous Friendship Locations
+    - Remove Legendary Pokemon Locations
+    - Remove Power Training Locations
+    - Remove Attraction Prisma Locations
+    - Remove Pokemon Unlock Locations
 Pokemon Black and White:
     - Pokemon Black and White
     - Locations
@@ -1453,19 +1567,43 @@ Pokemon Black and White:
     - Goal
     - Randomize Wild Pokemon
     - Randomize Trainer Pokemon
+    - Randomize Starter Pokemon
+    - Randomize Static Pokemon
+    - Randomize Gift Pokemon
+    - Randomize Legendary Pokemon
+    - Pokemon Randomization Adjustments
+    - Randomize Base Stats
+    - Randomize Evolutions
+    - Randomize Types
+    - Randomize Level Up Movesets
+    - "Randomize TM/HM Compatibility"
+    - Randomize Catch Rates
+    - Stats Randomization Adjustments
+    - Randomize Move Data
+    - Randomize Type Chart
+    - Move Data Randomization Adjustments
     - Shuffle Badge Rewards
     - Shuffle TM Rewards
     - Dexsanity
+    - Seensanity
+    - Formsanity
+    - Shinysanity
+    - Dexcountsanity
     - Season Control
-    - Modify Encounter Rates
-    - All Pokemon Seen
     - Modify Item Pool
     - Modify Logic
+    - Modify Encounter Rates
+    - All Pokemon Seen
+    - Replace Evolution Methods
+    - Master Ball Seller
+    - Funny Dialog
+    - Start Inventory
 Pokemon Crystal:
     - Pokemon Crystal
     - Locations
     - Name
     - Goal
+    - Johto Only
     - Elite Four Requirement
     - Elite Four Count
     - Red Requirement
@@ -1477,7 +1615,6 @@ Pokemon Crystal:
     - Route 44 Access Requirement
     - Route 44 Access Count
     - Magnet Train Access
-    - Vanilla Clair
     - Randomize Starting Town
     - Randomize Hidden Items
     - Require Itemfinder
@@ -1485,9 +1622,6 @@ Pokemon Crystal:
     - Add Missing Useful Items
     - Route 32 Access Condition
     - Dark Areas
-    - Victory Road Access
-    - Kanto Access Requirement
-    - Kanto Access Count
     - Red Gyarados Access
     - Route 2 Access
     - Route 3 Access
@@ -1505,10 +1639,10 @@ Pokemon Crystal:
     - Kanto Trainersanity
     - Randomize Wilds
     - Dexsanity
+    - Shopsanity
     - Randomize Berry Trees
     - Randomize Pokedex
     - Randomize Pokemon Requests
-    - Randomize Phone Calls
     - Randomize Fly Unlocks
     - Randomize Bug Catching Contest
     - Randomize Starters
@@ -1520,11 +1654,11 @@ Pokemon Crystal:
     - Randomize Learnsets
     - Physical/Special Split
     - Randomize TM Moves
-    - TM Compatibility
     - HM Compatibility
+    - Randomize Base Stats
     - Randomize Types
-    - Randomize Palettes
     - Randomize Music
+    - Early Fly
     - Require Flash
     - HM Badge Requirements
     - Remove Ilex Forest Cut Tree
@@ -1537,6 +1671,7 @@ Pokemon Crystal:
     - Grasssanity
     - Trainer Palette
     - Progressive Rods
+    - Local Items
 Pokemon Emerald:
     - Pokemon Emerald
     - Locations
@@ -1586,6 +1721,7 @@ Pokemon Emerald:
     - Blind Trainers
     - Purge Spinners
     - Match Trainer Levels
+    - Match Trainer Levels Modifier
     - Double Battle Chance
     - Better Shops
     - Extra Boulders
@@ -1593,6 +1729,86 @@ Pokemon Emerald:
     - Modify Route 118
     - Free Fly Location
     - HM Requirements
+    - Randomize Music
+    - Randomize Fanfares
+    - Local Items
+Pokemon FireRed and LeafGreen:
+    - Pokemon FireRed and LeafGreen
+    - Locations
+    - Name
+    - Game Version
+    - Goal
+    - Kanto Only
+    - Random Starting Town
+    - Shuffle Dungeon Entrances
+    - Shuffle Hidden Items
+    - Extra Key Items
+    - Shopsanity
+    - Vending Machines
+    - Prizesanity
+    - Shop Prices
+    - Kanto Trainersanity
+    - Sevii Trainersanity
+    - Dexsanity
+    - Famesanity
+    - Shuffle Pokedex
+    - Shuffle TM Case
+    - Shuffle Jumping Shoes
+    - Silph Co. Card Key
+    - Sevii Island Passes
+    - Fishing Rods
+    - Split Teas
+    - Gym Keys
+    - Itemfinder Required
+    - Flash Required
+    - Acrobatic Bicycle
+    - Oak's Aide Route 2
+    - Oak's Aide Route 10
+    - Oak's Aide Route 11
+    - Oak's Aide Route 16
+    - Oak's Aide Route 15
+    - Pokemon Lab Fossil Count
+    - Viridian City Roadblock
+    - Pewter City Roadblock
+    - Digletts Cave Roadblock
+    - Block Underground Paths
+    - Route 9 Roadblock
+    - Route 10 Waterfall
+    - Route 12 Boulders
+    - Route 12 Rocks
+    - Route 16 Rock
+    - Victory Road Rocks
+    - Early Gossipers
+    - Additional Dark Caves
+    - Viridian Gym Requirement
+    - Viridian Gym Count
+    - Route 22 Gate Requirement
+    - Route 22 Gate Count
+    - Route 23 Guard Requirement
+    - Route 23 Guard Count
+    - Elite Four Requirement
+    - Elite Four Count
+    - Elite Four Rematch Requirement
+    - Elite Four Rematch Count
+    - Cerulean Cave Requirement
+    - Cerulean Cave Count
+    - HM Compatibility
+    - Randomize Wild Pokemon
+    - Wild Pokemon Groups
+    - Randomize Starters
+    - Randomize Trainer Parties
+    - Randomize Legendary Pokemon
+    - Randomize Misc Pokemon
+    - Randomize Types
+    - Randomize Abilities
+    - Randomize Base Stats
+    - Randomize Moves
+    - Move Match Type Bias
+    - Move Normal Type Bias
+    - Physical/Special Split
+    - Randomize Move Types
+    - Randomize TM/Tutor Moves
+    - TM/Tutor Compatibility
     - Randomize Music
     - Randomize Fanfares
     - Local Items
@@ -1794,6 +2010,7 @@ Slay the Spire:
     - Shop Potion Slots
     - Shop Remove Slots
     - Shop Sanity Costs
+    - Seeded Run
 "SMW: Spicy Mycena Waffles":
     - "SMW: Spicy Mycena Waffles"
     - Locations
@@ -1967,6 +2184,7 @@ Sonic Adventure DX:
     - Reverse Control Trap Duration
     - Traps and filler on Boss Fights
     - Traps and filler on Perfect Chaos Fight
+    - Egg Carrier starts transformed
 Starcraft 2:
     - Starcraft 2
     - Locations
@@ -1996,6 +2214,7 @@ Stardew Valley:
     - Bundle Per Room
     - Bundle Price
     - Entrance Randomization
+    - Start Without
     - Season Randomization
     - Cropsanity
     - Backpack Size
@@ -2010,9 +2229,12 @@ Stardew Valley:
     - Museumsanity
     - Monstersanity
     - Shipsanity
+    - Eatsanity
     - Cooksanity
     - Chefsanity
     - Craftsanity
+    - Secretsanity
+    - Hatsanity
     - Friendsanity
     - Friendsanity Heart Size
     - Moviesanity
@@ -2105,30 +2327,10 @@ Super Mario World:
     - Level Palette Shuffle
     - Overworld Palette Shuffle
     - Starting Life Count
-Super Metroid:
-    - Super Metroid
-    - Locations
-    - Name
-    - Preset
-    - Maximum Difficulty
-    - Start Location
-    - Missile Quantity
-    - Super Quantity
-    - Power Bomb Quantity
-    - Area Randomization
-    - Doors Colors Rando
-    - Boss Randomization
-    - Randomize the escape sequence
-    - Nerfed Charge
-    - Gravity Behaviour
-    - Endgame behavior with Tourian
-    - Custom objectives
-    - Custom objective count
 Terraria:
     - Terraria
     - Locations
     - Name
-    - Calamity Mod Integration
     - Goal
     - Early Pre-Hardmode Achievements
     - Normal Achievements
@@ -2395,13 +2597,3 @@ Zillion:
     - start character
     - skill
     - map generation
-Zork Grand Inquisitor:
-    - Zork Grand Inquisitor
-    - Locations
-    - Name
-    - Goal
-    - Starting Location
-    - Hotspots
-    - Deathsanity
-    - Landmarksanity
-    - Entrance Randomizer
